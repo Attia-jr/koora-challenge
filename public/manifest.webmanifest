@@ -1,0 +1,1 @@
+{ "name": "Koora Challenge", "short_name": "Koora", "start_url": "/", "display": "standalone", "background_color": "#071f18", "theme_color": "#0b3d2e", "icons": [ { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" } ] }

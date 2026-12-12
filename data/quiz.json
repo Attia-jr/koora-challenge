@@ -1,0 +1,1042 @@
+[
+  {
+    "text": {
+      "en": "Who won the 2022 World Cup?",
+      "ar": "مين كسب كأس العالم 2022؟"
+    },
+    "options": [
+      {
+        "en": "Argentina",
+        "ar": "الأرجنتين"
+      },
+      {
+        "en": "France",
+        "ar": "فرنسا"
+      },
+      {
+        "en": "Brazil",
+        "ar": "البرازيل"
+      },
+      {
+        "en": "Croatia",
+        "ar": "كرواتيا"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Which country has won the most Africa Cup of Nations titles?",
+      "ar": "أنهي دولة كسبت أمم أفريقيا أكتر مرات؟"
+    },
+    "options": [
+      {
+        "en": "Egypt",
+        "ar": "مصر"
+      },
+      {
+        "en": "Cameroon",
+        "ar": "الكاميرون"
+      },
+      {
+        "en": "Ghana",
+        "ar": "غانا"
+      },
+      {
+        "en": "Nigeria",
+        "ar": "نيجيريا"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Where was the 2010 World Cup held?",
+      "ar": "كأس العالم 2010 اتلعب فين؟"
+    },
+    "options": [
+      {
+        "en": "South Africa",
+        "ar": "جنوب أفريقيا"
+      },
+      {
+        "en": "Germany",
+        "ar": "ألمانيا"
+      },
+      {
+        "en": "Brazil",
+        "ar": "البرازيل"
+      },
+      {
+        "en": "Japan & Korea",
+        "ar": "اليابان وكوريا"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Which club has won the most Champions League / European Cup titles?",
+      "ar": "أنهي نادي كسب دوري أبطال أوروبا أكتر مرات؟"
+    },
+    "options": [
+      {
+        "en": "Real Madrid",
+        "ar": "ريال مدريد"
+      },
+      {
+        "en": "AC Milan",
+        "ar": "ميلان"
+      },
+      {
+        "en": "Bayern Munich",
+        "ar": "بايرن ميونخ"
+      },
+      {
+        "en": "Liverpool",
+        "ar": "ليفربول"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Which country hosted the first World Cup in 1930?",
+      "ar": "أنهي دولة استضافت أول كأس عالم سنة 1930؟"
+    },
+    "options": [
+      {
+        "en": "Uruguay",
+        "ar": "أوروجواي"
+      },
+      {
+        "en": "Italy",
+        "ar": "إيطاليا"
+      },
+      {
+        "en": "Brazil",
+        "ar": "البرازيل"
+      },
+      {
+        "en": "England",
+        "ar": "إنجلترا"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Who won Euro 2024?",
+      "ar": "مين كسب يورو 2024؟"
+    },
+    "options": [
+      {
+        "en": "Spain",
+        "ar": "إسبانيا"
+      },
+      {
+        "en": "England",
+        "ar": "إنجلترا"
+      },
+      {
+        "en": "France",
+        "ar": "فرنسا"
+      },
+      {
+        "en": "Germany",
+        "ar": "ألمانيا"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Which country has won the most World Cups?",
+      "ar": "أنهي دولة كسبت كأس العالم أكتر مرات؟"
+    },
+    "options": [
+      {
+        "en": "Brazil",
+        "ar": "البرازيل"
+      },
+      {
+        "en": "Germany",
+        "ar": "ألمانيا"
+      },
+      {
+        "en": "Italy",
+        "ar": "إيطاليا"
+      },
+      {
+        "en": "Argentina",
+        "ar": "الأرجنتين"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "How many Ballon d'Or awards has Lionel Messi won?",
+      "ar": "ميسي كسب الكرة الذهبية كام مرة؟"
+    },
+    "options": [
+      {
+        "en": "8",
+        "ar": "8"
+      },
+      {
+        "en": "7",
+        "ar": "7"
+      },
+      {
+        "en": "6",
+        "ar": "6"
+      },
+      {
+        "en": "5",
+        "ar": "5"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "In which year did Egypt first play at a World Cup?",
+      "ar": "مصر لعبت أول كأس عالم سنة كام؟"
+    },
+    "options": [
+      {
+        "en": "1934",
+        "ar": "1934"
+      },
+      {
+        "en": "1990",
+        "ar": "1990"
+      },
+      {
+        "en": "1950",
+        "ar": "1950"
+      },
+      {
+        "en": "2018",
+        "ar": "2018"
+      }
+    ],
+    "answer": 0,
+    "level": 3
+  },
+  {
+    "text": {
+      "en": "Which country hosted the 2022 World Cup?",
+      "ar": "أنهي دولة استضافت كأس العالم 2022؟"
+    },
+    "options": [
+      {
+        "en": "Qatar",
+        "ar": "قطر"
+      },
+      {
+        "en": "Russia",
+        "ar": "روسيا"
+      },
+      {
+        "en": "Saudi Arabia",
+        "ar": "السعودية"
+      },
+      {
+        "en": "UAE",
+        "ar": "الإمارات"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Who won the 2021 Africa Cup of Nations (played in 2022)?",
+      "ar": "مين كسب أمم أفريقيا 2021 (اتلعبت 2022)؟"
+    },
+    "options": [
+      {
+        "en": "Senegal",
+        "ar": "السنغال"
+      },
+      {
+        "en": "Egypt",
+        "ar": "مصر"
+      },
+      {
+        "en": "Cameroon",
+        "ar": "الكاميرون"
+      },
+      {
+        "en": "Algeria",
+        "ar": "الجزائر"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "How far did Morocco go at the 2022 World Cup?",
+      "ar": "المغرب وصل لفين في كأس العالم 2022؟"
+    },
+    "options": [
+      {
+        "en": "Semi-final",
+        "ar": "نصف النهائي"
+      },
+      {
+        "en": "Quarter-final",
+        "ar": "ربع النهائي"
+      },
+      {
+        "en": "Final",
+        "ar": "النهائي"
+      },
+      {
+        "en": "Round of 16",
+        "ar": "دور الـ16"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Which three countries host the 2026 World Cup?",
+      "ar": "أنهي 3 دول بيستضيفوا كأس العالم 2026؟"
+    },
+    "options": [
+      {
+        "en": "USA, Canada, Mexico",
+        "ar": "أمريكا وكندا والمكسيك"
+      },
+      {
+        "en": "Spain, Portugal, Morocco",
+        "ar": "إسبانيا والبرتغال والمغرب"
+      },
+      {
+        "en": "USA, Mexico, Brazil",
+        "ar": "أمريكا والمكسيك والبرازيل"
+      },
+      {
+        "en": "Canada, USA, Argentina",
+        "ar": "كندا وأمريكا والأرجنتين"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Which club were the Premier League 'Invincibles' of 2003-04?",
+      "ar": "مين الفريق اللي كمل موسم 2003-04 في الدوري الإنجليزي من غير هزيمة؟"
+    },
+    "options": [
+      {
+        "en": "Arsenal",
+        "ar": "آرسنال"
+      },
+      {
+        "en": "Manchester United",
+        "ar": "مانشستر يونايتد"
+      },
+      {
+        "en": "Chelsea",
+        "ar": "تشيلسي"
+      },
+      {
+        "en": "Liverpool",
+        "ar": "ليفربول"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "What does VAR stand for?",
+      "ar": "VAR اختصار لإيه؟"
+    },
+    "options": [
+      {
+        "en": "Video Assistant Referee",
+        "ar": "حكم الفيديو المساعد"
+      },
+      {
+        "en": "Virtual Action Replay",
+        "ar": "إعادة افتراضية للعبة"
+      },
+      {
+        "en": "Video Action Review",
+        "ar": "مراجعة اللعبة بالفيديو"
+      },
+      {
+        "en": "Verified Assistant Referee",
+        "ar": "حكم مساعد معتمد"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Who won Euro 2016?",
+      "ar": "مين كسب يورو 2016؟"
+    },
+    "options": [
+      {
+        "en": "Portugal",
+        "ar": "البرتغال"
+      },
+      {
+        "en": "France",
+        "ar": "فرنسا"
+      },
+      {
+        "en": "Germany",
+        "ar": "ألمانيا"
+      },
+      {
+        "en": "Wales",
+        "ar": "ويلز"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Which club has won the most Premier League titles?",
+      "ar": "أنهي نادي كسب الدوري الإنجليزي الممتاز أكتر مرات؟"
+    },
+    "options": [
+      {
+        "en": "Manchester United",
+        "ar": "مانشستر يونايتد"
+      },
+      {
+        "en": "Manchester City",
+        "ar": "مانشستر سيتي"
+      },
+      {
+        "en": "Chelsea",
+        "ar": "تشيلسي"
+      },
+      {
+        "en": "Arsenal",
+        "ar": "آرسنال"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Who beat Argentina in the 2014 World Cup final?",
+      "ar": "مين كسب الأرجنتين في نهائي كأس العالم 2014؟"
+    },
+    "options": [
+      {
+        "en": "Germany",
+        "ar": "ألمانيا"
+      },
+      {
+        "en": "Netherlands",
+        "ar": "هولندا"
+      },
+      {
+        "en": "Brazil",
+        "ar": "البرازيل"
+      },
+      {
+        "en": "Spain",
+        "ar": "إسبانيا"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Which club won the 2005 'Miracle of Istanbul' Champions League final?",
+      "ar": "مين كسب نهائي 'معجزة إسطنبول' في دوري الأبطال 2005؟"
+    },
+    "options": [
+      {
+        "en": "Liverpool",
+        "ar": "ليفربول"
+      },
+      {
+        "en": "AC Milan",
+        "ar": "ميلان"
+      },
+      {
+        "en": "Barcelona",
+        "ar": "برشلونة"
+      },
+      {
+        "en": "Chelsea",
+        "ar": "تشيلسي"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Who has scored the most goals in Champions League history?",
+      "ar": "مين الهداف التاريخي لدوري أبطال أوروبا؟"
+    },
+    "options": [
+      {
+        "en": "Cristiano Ronaldo",
+        "ar": "كريستيانو رونالدو"
+      },
+      {
+        "en": "Lionel Messi",
+        "ar": "ليونيل ميسي"
+      },
+      {
+        "en": "Robert Lewandowski",
+        "ar": "روبرت ليفاندوفسكي"
+      },
+      {
+        "en": "Karim Benzema",
+        "ar": "كريم بنزيما"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "What is the name of Real Madrid's stadium?",
+      "ar": "اسم ملعب ريال مدريد إيه؟"
+    },
+    "options": [
+      {
+        "en": "Santiago Bernabéu",
+        "ar": "سانتياجو برنابيو"
+      },
+      {
+        "en": "Camp Nou",
+        "ar": "كامب نو"
+      },
+      {
+        "en": "Wanda Metropolitano",
+        "ar": "واندا ميتروبوليتانو"
+      },
+      {
+        "en": "Mestalla",
+        "ar": "ميستايا"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Which club's anthem is 'You'll Never Walk Alone'?",
+      "ar": "أنهي نادي نشيده 'You'll Never Walk Alone'؟"
+    },
+    "options": [
+      {
+        "en": "Liverpool",
+        "ar": "ليفربول"
+      },
+      {
+        "en": "Manchester United",
+        "ar": "مانشستر يونايتد"
+      },
+      {
+        "en": "Arsenal",
+        "ar": "آرسنال"
+      },
+      {
+        "en": "Chelsea",
+        "ar": "تشيلسي"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Egypt won three Africa Cups of Nations in a row. Which years?",
+      "ar": "مصر كسبت أمم أفريقيا 3 مرات ورا بعض. سنين كام؟"
+    },
+    "options": [
+      {
+        "en": "2006, 2008, 2010",
+        "ar": "2006، 2008، 2010"
+      },
+      {
+        "en": "1998, 2000, 2002",
+        "ar": "1998، 2000، 2002"
+      },
+      {
+        "en": "2008, 2010, 2012",
+        "ar": "2008، 2010، 2012"
+      },
+      {
+        "en": "1986, 1988, 1990",
+        "ar": "1986، 1988، 1990"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "In which season did Leicester City win the Premier League?",
+      "ar": "ليستر سيتي كسب الدوري الإنجليزي موسم كام؟"
+    },
+    "options": [
+      {
+        "en": "2015-16",
+        "ar": "2015-16"
+      },
+      {
+        "en": "2016-17",
+        "ar": "2016-17"
+      },
+      {
+        "en": "2014-15",
+        "ar": "2014-15"
+      },
+      {
+        "en": "2013-14",
+        "ar": "2013-14"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "How long is a normal football match (without extra time)?",
+      "ar": "ماتش الكورة العادي مدته قد إيه (من غير وقت إضافي)؟"
+    },
+    "options": [
+      {
+        "en": "90 minutes",
+        "ar": "90 دقيقة"
+      },
+      {
+        "en": "80 minutes",
+        "ar": "80 دقيقة"
+      },
+      {
+        "en": "100 minutes",
+        "ar": "100 دقيقة"
+      },
+      {
+        "en": "120 minutes",
+        "ar": "120 دقيقة"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "How far is the penalty spot from the goal line?",
+      "ar": "نقطة الجزاء بعيدة عن خط المرمى قد إيه؟"
+    },
+    "options": [
+      {
+        "en": "11 metres (12 yards)",
+        "ar": "11 متر (12 ياردة)"
+      },
+      {
+        "en": "9 metres",
+        "ar": "9 متر"
+      },
+      {
+        "en": "16.5 metres",
+        "ar": "16.5 متر"
+      },
+      {
+        "en": "13 metres",
+        "ar": "13 متر"
+      }
+    ],
+    "answer": 0,
+    "level": 3
+  },
+  {
+    "text": {
+      "en": "Which Egyptian club wears white shirts with two red stripes?",
+      "ar": "أنهي نادي مصري بيلبس تيشيرت أبيض بخطين أحمر؟"
+    },
+    "options": [
+      {
+        "en": "Zamalek",
+        "ar": "الزمالك"
+      },
+      {
+        "en": "Al Ahly",
+        "ar": "الأهلي"
+      },
+      {
+        "en": "Ismaily",
+        "ar": "الإسماعيلي"
+      },
+      {
+        "en": "Al Masry",
+        "ar": "المصري"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Which country did France beat in the 2018 World Cup final?",
+      "ar": "فرنسا كسبت مين في نهائي كأس العالم 2018؟"
+    },
+    "options": [
+      {
+        "en": "Croatia",
+        "ar": "كرواتيا"
+      },
+      {
+        "en": "Belgium",
+        "ar": "بلجيكا"
+      },
+      {
+        "en": "Argentina",
+        "ar": "الأرجنتين"
+      },
+      {
+        "en": "England",
+        "ar": "إنجلترا"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Which player is nicknamed 'The Egyptian King'?",
+      "ar": "مين اللاعب اللي لقبه 'الملك المصري'؟"
+    },
+    "options": [
+      {
+        "en": "Mohamed Salah",
+        "ar": "محمد صلاح"
+      },
+      {
+        "en": "Mohamed Aboutrika",
+        "ar": "محمد أبو تريكة"
+      },
+      {
+        "en": "Omar Marmoush",
+        "ar": "عمر مرموش"
+      },
+      {
+        "en": "Ahmed Hassan",
+        "ar": "أحمد حسن"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "How many players does each team have on the pitch?",
+      "ar": "كل فريق بيلعب بكام لاعب في الملعب؟"
+    },
+    "options": [
+      {
+        "en": "11",
+        "ar": "11"
+      },
+      {
+        "en": "10",
+        "ar": "10"
+      },
+      {
+        "en": "12",
+        "ar": "12"
+      },
+      {
+        "en": "9",
+        "ar": "9"
+      }
+    ],
+    "answer": 0,
+    "level": 1
+  },
+  {
+    "text": {
+      "en": "Who won the 2023 Africa Cup of Nations (played in 2024)?",
+      "ar": "مين كسب أمم أفريقيا 2023 (اتلعبت 2024)؟"
+    },
+    "options": [
+      {
+        "en": "Ivory Coast",
+        "ar": "كوت ديفوار"
+      },
+      {
+        "en": "Nigeria",
+        "ar": "نيجيريا"
+      },
+      {
+        "en": "South Africa",
+        "ar": "جنوب أفريقيا"
+      },
+      {
+        "en": "Morocco",
+        "ar": "المغرب"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Who scored Egypt's goal against the Netherlands at the 1990 World Cup?",
+      "ar": "مين جاب هدف مصر في هولندا في كأس العالم 1990؟"
+    },
+    "options": [
+      {
+        "en": "Magdi Abdelghani",
+        "ar": "مجدي عبد الغني"
+      },
+      {
+        "en": "Hossam Hassan",
+        "ar": "حسام حسن"
+      },
+      {
+        "en": "Mahmoud El Khatib",
+        "ar": "محمود الخطيب"
+      },
+      {
+        "en": "Hany Ramzy",
+        "ar": "هاني رمزي"
+      }
+    ],
+    "answer": 0,
+    "level": 3
+  },
+  {
+    "text": {
+      "en": "Which club won the first European Cup in 1956?",
+      "ar": "مين كسب أول كأس أوروبا سنة 1956؟"
+    },
+    "options": [
+      {
+        "en": "Real Madrid",
+        "ar": "ريال مدريد"
+      },
+      {
+        "en": "Benfica",
+        "ar": "بنفيكا"
+      },
+      {
+        "en": "AC Milan",
+        "ar": "ميلان"
+      },
+      {
+        "en": "Reims",
+        "ar": "ريمس"
+      }
+    ],
+    "answer": 0,
+    "level": 3
+  },
+  {
+    "text": {
+      "en": "Who won the Golden Boot at the 2022 World Cup?",
+      "ar": "مين هداف كأس العالم 2022؟"
+    },
+    "options": [
+      {
+        "en": "Kylian Mbappé",
+        "ar": "كيليان مبابي"
+      },
+      {
+        "en": "Lionel Messi",
+        "ar": "ليونيل ميسي"
+      },
+      {
+        "en": "Olivier Giroud",
+        "ar": "أوليفييه جيرو"
+      },
+      {
+        "en": "Julián Álvarez",
+        "ar": "خوليان ألفاريز"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Which country surprisingly won Euro 2004?",
+      "ar": "مين الدولة اللي كسبت يورو 2004 بمفاجأة كبيرة؟"
+    },
+    "options": [
+      {
+        "en": "Greece",
+        "ar": "اليونان"
+      },
+      {
+        "en": "Portugal",
+        "ar": "البرتغال"
+      },
+      {
+        "en": "Czech Republic",
+        "ar": "التشيك"
+      },
+      {
+        "en": "Denmark",
+        "ar": "الدنمارك"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Which was the first African team to reach a World Cup quarter-final (1990)?",
+      "ar": "أول منتخب أفريقي يوصل ربع نهائي كأس العالم (1990)؟"
+    },
+    "options": [
+      {
+        "en": "Cameroon",
+        "ar": "الكاميرون"
+      },
+      {
+        "en": "Egypt",
+        "ar": "مصر"
+      },
+      {
+        "en": "Nigeria",
+        "ar": "نيجيريا"
+      },
+      {
+        "en": "Morocco",
+        "ar": "المغرب"
+      }
+    ],
+    "answer": 0,
+    "level": 3
+  },
+  {
+    "text": {
+      "en": "Who coached Egypt to three Africa Cup of Nations titles in a row?",
+      "ar": "مين المدرب اللي كسب بمصر أمم أفريقيا 3 مرات ورا بعض؟"
+    },
+    "options": [
+      {
+        "en": "Hassan Shehata",
+        "ar": "حسن شحاتة"
+      },
+      {
+        "en": "Mahmoud El Gohary",
+        "ar": "محمود الجوهري"
+      },
+      {
+        "en": "Bob Bradley",
+        "ar": "بوب برادلي"
+      },
+      {
+        "en": "Hector Cuper",
+        "ar": "هيكتور كوبر"
+      }
+    ],
+    "answer": 0,
+    "level": 2
+  },
+  {
+    "text": {
+      "en": "Who is the all-time top scorer in World Cup history?",
+      "ar": "مين الهداف التاريخي لكأس العالم؟"
+    },
+    "options": [
+      {
+        "en": "Miroslav Klose",
+        "ar": "ميروسلاف كلوزه"
+      },
+      {
+        "en": "Ronaldo Nazário",
+        "ar": "رونالدو نازاريو"
+      },
+      {
+        "en": "Lionel Messi",
+        "ar": "ليونيل ميسي"
+      },
+      {
+        "en": "Just Fontaine",
+        "ar": "جوست فونتين"
+      }
+    ],
+    "answer": 0,
+    "level": 3
+  },
+  {
+    "text": {
+      "en": "In which year was Al Ahly founded?",
+      "ar": "النادي الأهلي اتأسس سنة كام؟"
+    },
+    "options": [
+      {
+        "en": "1907",
+        "ar": "1907"
+      },
+      {
+        "en": "1911",
+        "ar": "1911"
+      },
+      {
+        "en": "1920",
+        "ar": "1920"
+      },
+      {
+        "en": "1897",
+        "ar": "1897"
+      }
+    ],
+    "answer": 0,
+    "level": 3
+  },
+  {
+    "text": {
+      "en": "In which year was Zamalek founded?",
+      "ar": "نادي الزمالك اتأسس سنة كام؟"
+    },
+    "options": [
+      {
+        "en": "1911",
+        "ar": "1911"
+      },
+      {
+        "en": "1907",
+        "ar": "1907"
+      },
+      {
+        "en": "1925",
+        "ar": "1925"
+      },
+      {
+        "en": "1899",
+        "ar": "1899"
+      }
+    ],
+    "answer": 0,
+    "level": 3
+  }
+]

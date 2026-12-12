@@ -1,0 +1,392 @@
+[
+  {
+    "options": [
+      {
+        "en": "Messi",
+        "ar": "ميسي"
+      },
+      {
+        "en": "Di María",
+        "ar": "دي ماريا"
+      },
+      {
+        "en": "Agüero",
+        "ar": "أجويرو"
+      },
+      {
+        "en": "Luis Suárez",
+        "ar": "لويس سواريز"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Suárez is from Uruguay, the others are Argentine.",
+      "ar": "سواريز من أوروجواي، والباقيين أرجنتينيين."
+    },
+    "level": 1
+  },
+  {
+    "options": [
+      {
+        "en": "Salah",
+        "ar": "صلاح"
+      },
+      {
+        "en": "Marmoush",
+        "ar": "مرموش"
+      },
+      {
+        "en": "Trezeguet",
+        "ar": "تريزيجيه"
+      },
+      {
+        "en": "Mahrez",
+        "ar": "محرز"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Mahrez is Algerian, the others are Egyptian.",
+      "ar": "محرز جزائري، والباقيين مصريين."
+    },
+    "level": 1
+  },
+  {
+    "options": [
+      {
+        "en": "Anfield",
+        "ar": "أنفيلد"
+      },
+      {
+        "en": "Old Trafford",
+        "ar": "أولد ترافورد"
+      },
+      {
+        "en": "Camp Nou",
+        "ar": "كامب نو"
+      },
+      {
+        "en": "Emirates Stadium",
+        "ar": "ملعب الإمارات"
+      }
+    ],
+    "answer": 2,
+    "why": {
+      "en": "Camp Nou is in Spain, the others are in England.",
+      "ar": "كامب نو في إسبانيا، والباقيين في إنجلترا."
+    },
+    "level": 1
+  },
+  {
+    "options": [
+      {
+        "en": "Brazil",
+        "ar": "البرازيل"
+      },
+      {
+        "en": "Germany",
+        "ar": "ألمانيا"
+      },
+      {
+        "en": "Italy",
+        "ar": "إيطاليا"
+      },
+      {
+        "en": "Netherlands",
+        "ar": "هولندا"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "The Netherlands has never won the World Cup.",
+      "ar": "هولندا عمرها ما كسبت كأس العالم."
+    },
+    "level": 2
+  },
+  {
+    "options": [
+      {
+        "en": "Buffon",
+        "ar": "بوفون"
+      },
+      {
+        "en": "Neuer",
+        "ar": "نوير"
+      },
+      {
+        "en": "Casillas",
+        "ar": "كاسياس"
+      },
+      {
+        "en": "Pirlo",
+        "ar": "بيرلو"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Pirlo is a midfielder, the others are goalkeepers.",
+      "ar": "بيرلو لاعب وسط، والباقيين حراس مرمى."
+    },
+    "level": 1
+  },
+  {
+    "options": [
+      {
+        "en": "Real Madrid",
+        "ar": "ريال مدريد"
+      },
+      {
+        "en": "Barcelona",
+        "ar": "برشلونة"
+      },
+      {
+        "en": "Atlético Madrid",
+        "ar": "أتلتيكو مدريد"
+      },
+      {
+        "en": "Juventus",
+        "ar": "يوفنتوس"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Juventus is Italian, the others are Spanish.",
+      "ar": "يوفنتوس إيطالي، والباقيين إسبان."
+    },
+    "level": 1
+  },
+  {
+    "options": [
+      {
+        "en": "Al Ahly",
+        "ar": "الأهلي"
+      },
+      {
+        "en": "Zamalek",
+        "ar": "الزمالك"
+      },
+      {
+        "en": "Pyramids",
+        "ar": "بيراميدز"
+      },
+      {
+        "en": "Wydad",
+        "ar": "الوداد"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Wydad is Moroccan, the others are Egyptian clubs.",
+      "ar": "الوداد مغربي، والباقيين أندية مصرية."
+    },
+    "level": 1
+  },
+  {
+    "options": [
+      {
+        "en": "Hakimi",
+        "ar": "حكيمي"
+      },
+      {
+        "en": "Ziyech",
+        "ar": "زياش"
+      },
+      {
+        "en": "Bounou",
+        "ar": "بونو"
+      },
+      {
+        "en": "Mané",
+        "ar": "ماني"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Mané is Senegalese, the others play for Morocco.",
+      "ar": "ماني سنغالي، والباقيين لعبوا للمغرب."
+    },
+    "level": 2
+  },
+  {
+    "options": [
+      {
+        "en": "Henry",
+        "ar": "هنري"
+      },
+      {
+        "en": "Zidane",
+        "ar": "زيدان"
+      },
+      {
+        "en": "Mbappé",
+        "ar": "مبابي"
+      },
+      {
+        "en": "Ronaldinho",
+        "ar": "رونالدينيو"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Ronaldinho is Brazilian, the others are French.",
+      "ar": "رونالدينيو برازيلي، والباقيين فرنساويين."
+    },
+    "level": 1
+  },
+  {
+    "options": [
+      {
+        "en": "Chelsea",
+        "ar": "تشيلسي"
+      },
+      {
+        "en": "Arsenal",
+        "ar": "آرسنال"
+      },
+      {
+        "en": "Tottenham",
+        "ar": "توتنهام"
+      },
+      {
+        "en": "Liverpool",
+        "ar": "ليفربول"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Liverpool is not a London club.",
+      "ar": "ليفربول مش من أندية لندن."
+    },
+    "level": 1
+  },
+  {
+    "options": [
+      {
+        "en": "Uruguay",
+        "ar": "أوروجواي"
+      },
+      {
+        "en": "Argentina",
+        "ar": "الأرجنتين"
+      },
+      {
+        "en": "Spain",
+        "ar": "إسبانيا"
+      },
+      {
+        "en": "Portugal",
+        "ar": "البرتغال"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Portugal has never won the World Cup.",
+      "ar": "البرتغال عمرها ما كسبت كأس العالم."
+    },
+    "level": 3
+  },
+  {
+    "options": [
+      {
+        "en": "Bayern Munich",
+        "ar": "بايرن ميونخ"
+      },
+      {
+        "en": "Dortmund",
+        "ar": "دورتموند"
+      },
+      {
+        "en": "Leverkusen",
+        "ar": "ليفركوزن"
+      },
+      {
+        "en": "Ajax",
+        "ar": "أياكس"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Ajax is Dutch, the others are German.",
+      "ar": "أياكس هولندي، والباقيين ألمان."
+    },
+    "level": 1
+  },
+  {
+    "options": [
+      {
+        "en": "Haaland",
+        "ar": "هالاند"
+      },
+      {
+        "en": "Ødegaard",
+        "ar": "أوديجارد"
+      },
+      {
+        "en": "Sørloth",
+        "ar": "سورلوث"
+      },
+      {
+        "en": "Ibrahimović",
+        "ar": "إبراهيموفيتش"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Ibrahimović is Swedish, the others are Norwegian.",
+      "ar": "إبراهيموفيتش سويدي، والباقيين نرويجيين."
+    },
+    "level": 2
+  },
+  {
+    "options": [
+      {
+        "en": "Aboutrika",
+        "ar": "أبو تريكة"
+      },
+      {
+        "en": "El Khatib",
+        "ar": "الخطيب"
+      },
+      {
+        "en": "Hossam Ghaly",
+        "ar": "حسام غالي"
+      },
+      {
+        "en": "Shikabala",
+        "ar": "شيكابالا"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Shikabala is a Zamalek icon, the others are Al Ahly legends.",
+      "ar": "شيكابالا رمز الزمالك، والباقيين أساطير الأهلي."
+    },
+    "level": 2
+  },
+  {
+    "options": [
+      {
+        "en": "Lewandowski",
+        "ar": "ليفاندوفسكي"
+      },
+      {
+        "en": "Kane",
+        "ar": "كين"
+      },
+      {
+        "en": "Müller",
+        "ar": "مولر"
+      },
+      {
+        "en": "Benzema",
+        "ar": "بنزيما"
+      }
+    ],
+    "answer": 3,
+    "why": {
+      "en": "Benzema never played for Bayern Munich.",
+      "ar": "بنزيما عمره ما لعب لبايرن ميونخ."
+    },
+    "level": 3
+  }
+]

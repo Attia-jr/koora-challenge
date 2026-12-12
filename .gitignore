@@ -1,0 +1,4 @@
+bin/
+cloudflared.log
+public-link.txt
+node_modules/

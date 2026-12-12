@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "salah",
+    "names": {
+      "en": "Mohamed Salah",
+      "ar": "محمد صلاح"
+    },
+    "aliases": [
+      "salah",
+      "mo salah",
+      "mohamed salah",
+      "mohammed salah",
+      "mohamed salah ghaly",
+      "صلاح",
+      "مو صلاح",
+      "محمد صلاح"
+    ],
+    "clues": [
+      {
+        "en": "I was born in 1992 in Nagrig, a village in Gharbia.",
+        "ar": "اتولدت سنة 1992 في قرية نجريج في الغربية."
+      },
+      {
+        "en": "My professional career started at El Mokawloon (Arab Contractors).",
+        "ar": "بدأت مشواري الاحترافي في المقاولون العرب."
+      },
+      {
+        "en": "I played for Basel, Chelsea, Fiorentina and Roma.",
+        "ar": "لعبت لبازل وتشيلسي وفيورنتينا وروما."
+      },
+      {
+        "en": "I won the Champions League in 2019 and the Premier League in 2020.",
+        "ar": "كسبت دوري الأبطال 2019 والدوري الإنجليزي 2020."
+      },
+      {
+        "en": "They call me 'The Egyptian King', Liverpool's number 11.",
+        "ar": "بيقولوا عليّا 'الملك المصري'، رقم 11 في ليفربول."
+      }
+    ],
+    "career": [
+      "mokawloon",
+      "basel",
+      "chelsea",
+      "fiorentina",
+      "roma",
+      "liverpool"
+    ],
+    "level": 1
+  },
+  {
+    "id": "messi",
+    "names": {
+      "en": "Lionel Messi",
+      "ar": "ليونيل ميسي"
+    },
+    "aliases": [
+      "messi",
+      "leo messi",
+      "lionel messi",
+      "ميسي",
+      "ليو ميسي",
+      "ليونيل ميسي",
+      "ميسى"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Rosario in 1987.",
+        "ar": "اتولدت في روساريو سنة 1987."
+      },
+      {
+        "en": "As a kid I needed growth-hormone treatment, and a club in Europe paid for it.",
+        "ar": "وأنا صغير كنت محتاج علاج هرمون نمو، ونادي في أوروبا اتكفل بيه."
+      },
+      {
+        "en": "I have won the Ballon d'Or a record 8 times.",
+        "ar": "كسبت الكرة الذهبية 8 مرات، رقم قياسي."
+      },
+      {
+        "en": "I lifted the 2022 World Cup in Qatar as captain.",
+        "ar": "رفعت كأس العالم 2022 في قطر وأنا كابتن."
+      },
+      {
+        "en": "Barcelona's legendary number 10, also played for PSG and Inter Miami.",
+        "ar": "أسطورة برشلونة رقم 10، ولعبت لباريس وإنتر ميامي."
+      }
+    ],
+    "career": [
+      "barcelona",
+      "psg",
+      "intermiami"
+    ],
+    "level": 1
+  },
+  {
+    "id": "cristiano",
+    "names": {
+      "en": "Cristiano Ronaldo",
+      "ar": "كريستيانو رونالدو"
+    },
+    "aliases": [
+      "cristiano",
+      "cristiano ronaldo",
+      "ronaldo",
+      "cr7",
+      "كريستيانو",
+      "كريستيانو رونالدو",
+      "رونالدو",
+      "الدون"
+    ],
+    "clues": [
+      {
+        "en": "I was born on the island of Madeira in 1985.",
+        "ar": "اتولدت في جزيرة ماديرا سنة 1985."
+      },
+      {
+        "en": "I started my career at Sporting CP in Lisbon.",
+        "ar": "بدأت مشواري في سبورتنج لشبونة."
+      },
+      {
+        "en": "I am the all-time top scorer in Champions League history.",
+        "ar": "أنا الهداف التاريخي لدوري أبطال أوروبا."
+      },
+      {
+        "en": "I played for Manchester United, Real Madrid, Juventus and Al Nassr.",
+        "ar": "لعبت لمانشستر يونايتد وريال مدريد ويوفنتوس والنصر."
+      },
+      {
+        "en": "My celebration is 'Siuuu' and my nickname is CR7.",
+        "ar": "احتفالي 'سيييي' واسمي المختصر CR7."
+      }
+    ],
+    "career": [
+      "sporting",
+      "manutd",
+      "realmadrid",
+      "juventus",
+      "manutd",
+      "alnassr"
+    ],
+    "level": 1
+  },
+  {
+    "id": "zidane",
+    "names": {
+      "en": "Zinedine Zidane",
+      "ar": "زين الدين زيدان"
+    },
+    "aliases": [
+      "zidane",
+      "zizou",
+      "zinedine zidane",
+      "zinadine zidane",
+      "زيدان",
+      "زين الدين زيدان",
+      "زيزو"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Marseille to parents from Algeria.",
+        "ar": "اتولدت في مارسيليا لأب وأم من الجزائر."
+      },
+      {
+        "en": "I played for Cannes and Bordeaux before moving to Italy.",
+        "ar": "لعبت لكان وبوردو قبل ما أروح إيطاليا."
+      },
+      {
+        "en": "I scored two headers in the 1998 World Cup final.",
+        "ar": "جبت هدفين بالراس في نهائي كأس العالم 1998."
+      },
+      {
+        "en": "I was sent off for a headbutt in the 2006 World Cup final.",
+        "ar": "اتطردت بسبب نطحة في نهائي كأس العالم 2006."
+      },
+      {
+        "en": "As a coach I won three Champions League titles in a row with Real Madrid.",
+        "ar": "كمدرب كسبت 3 دوري أبطال ورا بعض مع ريال مدريد."
+      }
+    ],
+    "career": [
+      "cannes",
+      "bordeaux",
+      "juventus",
+      "realmadrid"
+    ],
+    "level": 1
+  },
+  {
+    "id": "ronaldinho",
+    "names": {
+      "en": "Ronaldinho",
+      "ar": "رونالدينيو"
+    },
+    "aliases": [
+      "ronaldinho",
+      "ronaldinho gaucho",
+      "dinho",
+      "r10",
+      "رونالدينيو",
+      "رونالدينهو",
+      "رونالدينو"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Porto Alegre and started at Grêmio.",
+        "ar": "اتولدت في بورتو أليجري وبدأت في جريميو."
+      },
+      {
+        "en": "I played for Paris Saint-Germain before my big move to Spain.",
+        "ar": "لعبت لباريس سان جيرمان قبل انتقالي الكبير لإسبانيا."
+      },
+      {
+        "en": "I won the 2002 World Cup and scored a famous long free kick against England.",
+        "ar": "كسبت كأس العالم 2002 وجبت فري كيك مشهورة من بعيد في إنجلترا."
+      },
+      {
+        "en": "Real Madrid fans gave me a standing ovation at the Bernabéu in 2005.",
+        "ar": "جمهور ريال مدريد وقف يصقفلي في البرنابيو سنة 2005."
+      },
+      {
+        "en": "2005 Ballon d'Or winner, Barcelona magician famous for his big smile.",
+        "ar": "كسبت الكرة الذهبية 2005، ساحر برشلونة صاحب الضحكة المشهورة."
+      }
+    ],
+    "career": [
+      "gremio",
+      "psg",
+      "barcelona",
+      "acmilan",
+      "flamengo",
+      "atleticomineiro"
+    ],
+    "level": 1
+  },
+  {
+    "id": "aboutrika",
+    "names": {
+      "en": "Mohamed Aboutrika",
+      "ar": "محمد أبو تريكة"
+    },
+    "aliases": [
+      "aboutrika",
+      "abo trika",
+      "abu trika",
+      "abotrika",
+      "mohamed aboutrika",
+      "ابو تريكه",
+      "أبو تريكة",
+      "تريكه",
+      "محمد ابو تريكه",
+      "الماجيكو"
+    ],
+    "clues": [
+      {
+        "en": "I started my career at Tersana before moving to a bigger club in 2004.",
+        "ar": "بدأت في الترسانة وبعدين انتقلت لنادي أكبر سنة 2004."
+      },
+      {
+        "en": "I scored the winning penalty in the 2006 Africa Cup of Nations final.",
+        "ar": "جبت ضربة الجزاء الحاسمة في نهائي أمم أفريقيا 2006."
+      },
+      {
+        "en": "I showed a 'Sympathize with Gaza' T-shirt after scoring at AFCON 2008.",
+        "ar": "رفعت تيشيرت 'تعاطفاً مع غزة' بعد هدفي في أمم أفريقيا 2008."
+      },
+      {
+        "en": "I won the African Champions League several times with Al Ahly.",
+        "ar": "كسبت دوري أبطال أفريقيا كذا مرة مع الأهلي."
+      },
+      {
+        "en": "They call me 'The Magician' and 'Prince of Hearts', number 22.",
+        "ar": "بيقولوا عليّا 'الماجيكو' و'أمير القلوب'، رقم 22."
+      }
+    ],
+    "career": [
+      "tersana",
+      "ahly"
+    ],
+    "level": 1
+  },
+  {
+    "id": "hossamhassan",
+    "names": {
+      "en": "Hossam Hassan",
+      "ar": "حسام حسن"
+    },
+    "aliases": [
+      "hossam hassan",
+      "hossam",
+      "husam hassan",
+      "حسام حسن",
+      "حسام",
+      "العميد حسام"
+    ],
+    "clues": [
+      {
+        "en": "My twin brother is also a famous player and coach.",
+        "ar": "أخويا التوأم برضه لاعب ومدرب مشهور."
+      },
+      {
+        "en": "I played in Europe for PAOK in Greece and Neuchâtel Xamax in Switzerland.",
+        "ar": "لعبت في أوروبا لباوك في اليونان ونوشاتيل زاماكس في سويسرا."
+      },
+      {
+        "en": "I played for Egypt at the 1990 World Cup.",
+        "ar": "لعبت لمصر في كأس العالم 1990."
+      },
+      {
+        "en": "I won three Africa Cup of Nations titles: 1986, 1998 and 2006.",
+        "ar": "كسبت أمم أفريقيا 3 مرات: 1986 و1998 و2006."
+      },
+      {
+        "en": "Striker for both Al Ahly and Zamalek, became Egypt head coach in 2024.",
+        "ar": "مهاجم لعب للأهلي والزمالك، وبقيت مدرب منتخب مصر سنة 2024."
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "elhadary",
+    "names": {
+      "en": "Essam El Hadary",
+      "ar": "عصام الحضري"
+    },
+    "aliases": [
+      "el hadary",
+      "hadary",
+      "essam el hadary",
+      "essam el hadari",
+      "elhadary",
+      "الحضري",
+      "عصام الحضري",
+      "السد العالي"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Kafr El Battikh and started at Damietta.",
+        "ar": "اتولدت في كفر البطيخ وبدأت في دمياط."
+      },
+      {
+        "en": "My controversial move from Al Ahly to Sion in Switzerland made headlines in 2008.",
+        "ar": "انتقالي من الأهلي لسيون السويسري سنة 2008 عمل أزمة كبيرة."
+      },
+      {
+        "en": "I won four Africa Cup of Nations titles.",
+        "ar": "كسبت أمم أفريقيا 4 مرات."
+      },
+      {
+        "en": "At 45, I became the oldest player ever to play at a World Cup (2018).",
+        "ar": "وأنا عندي 45 سنة بقيت أكبر لاعب يلعب في كأس العالم (2018)."
+      },
+      {
+        "en": "Egypt's legendary goalkeeper, nicknamed 'The High Dam'.",
+        "ar": "حارس مصر الأسطوري، لقبي 'السد العالي'."
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "mbappe",
+    "names": {
+      "en": "Kylian Mbappé",
+      "ar": "كيليان مبابي"
+    },
+    "aliases": [
+      "mbappe",
+      "kylian mbappe",
+      "mbape",
+      "مبابي",
+      "كيليان مبابي",
+      "امبابي"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Paris in 1998 and grew up in Bondy.",
+        "ar": "اتولدت في باريس سنة 1998 واتربيت في بوندي."
+      },
+      {
+        "en": "I won the French league with Monaco as a teenager.",
+        "ar": "كسبت الدوري الفرنسي مع موناكو وأنا لسه مراهق."
+      },
+      {
+        "en": "I won the World Cup at 19 in 2018.",
+        "ar": "كسبت كأس العالم وأنا عندي 19 سنة في 2018."
+      },
+      {
+        "en": "I scored a hat-trick in the 2022 World Cup final and still lost.",
+        "ar": "جبت هاتريك في نهائي كأس العالم 2022 وخسرت برضه."
+      },
+      {
+        "en": "PSG's all-time top scorer, moved to Real Madrid in 2024.",
+        "ar": "الهداف التاريخي لباريس، وانتقلت لريال مدريد سنة 2024."
+      }
+    ],
+    "career": [
+      "monaco",
+      "psg",
+      "realmadrid"
+    ],
+    "level": 1
+  },
+  {
+    "id": "haaland",
+    "names": {
+      "en": "Erling Haaland",
+      "ar": "إيرلينج هالاند"
+    },
+    "aliases": [
+      "haaland",
+      "erling haaland",
+      "halland",
+      "haland",
+      "هالاند",
+      "ايرلينج هالاند",
+      "هولاند"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Leeds, England, in 2000.",
+        "ar": "اتولدت في ليدز في إنجلترا سنة 2000."
+      },
+      {
+        "en": "My father also played in the Premier League, for Leeds and Manchester City.",
+        "ar": "أبويا كمان لعب في الدوري الإنجليزي، لليدز ومانشستر سيتي."
+      },
+      {
+        "en": "I scored 9 goals in one match at the U-20 World Cup.",
+        "ar": "جبت 9 أهداف في ماتش واحد في كأس العالم للشباب."
+      },
+      {
+        "en": "I played for Molde, Red Bull Salzburg and Borussia Dortmund.",
+        "ar": "لعبت لمولده وريد بول سالزبورج وبوروسيا دورتموند."
+      },
+      {
+        "en": "Norwegian striker who scored a record 36 Premier League goals in one season.",
+        "ar": "مهاجم نرويجي جبت 36 هدف في موسم واحد في الدوري الإنجليزي، رقم قياسي."
+      }
+    ],
+    "career": [
+      "molde",
+      "salzburg",
+      "dortmund",
+      "mancity"
+    ],
+    "level": 1
+  },
+  {
+    "id": "neymar",
+    "names": {
+      "en": "Neymar",
+      "ar": "نيمار"
+    },
+    "aliases": [
+      "neymar",
+      "neymar jr",
+      "neymar junior",
+      "نيمار",
+      "نيمار جونيور"
+    ],
+    "clues": [
+      {
+        "en": "I was born in 1992 in Mogi das Cruzes, near São Paulo.",
+        "ar": "اتولدت سنة 1992 في موجي داس كروزيس جنب ساو باولو."
+      },
+      {
+        "en": "I won the Copa Libertadores with Santos in 2011.",
+        "ar": "كسبت كوبا ليبرتادوريس مع سانتوس سنة 2011."
+      },
+      {
+        "en": "I was part of the famous 'MSN' attacking trio.",
+        "ar": "كنت جزء من الثلاثي الهجومي المشهور 'MSN'."
+      },
+      {
+        "en": "My 222 million euro transfer in 2017 is still the world record.",
+        "ar": "انتقالي بـ 222 مليون يورو سنة 2017 لسه أغلى صفقة في التاريخ."
+      },
+      {
+        "en": "Brazil's number 10 who passed Pelé's goal record for the national team.",
+        "ar": "رقم 10 البرازيل اللي عدّى رقم بيليه في أهداف المنتخب."
+      }
+    ],
+    "career": [
+      "santos",
+      "barcelona",
+      "psg",
+      "alhilal",
+      "santos"
+    ],
+    "level": 1
+  },
+  {
+    "id": "mahrez",
+    "names": {
+      "en": "Riyad Mahrez",
+      "ar": "رياض محرز"
+    },
+    "aliases": [
+      "mahrez",
+      "riyad mahrez",
+      "riyadh mahrez",
+      "محرز",
+      "رياض محرز"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Sarcelles, France, in 1991.",
+        "ar": "اتولدت في سارسيل في فرنسا سنة 1991."
+      },
+      {
+        "en": "I played in France for Le Havre before moving to England.",
+        "ar": "لعبت في فرنسا للوهافر قبل ما أروح إنجلترا."
+      },
+      {
+        "en": "I won the Premier League and the PFA Player of the Year with Leicester in 2016.",
+        "ar": "كسبت الدوري الإنجليزي وجايزة أحسن لاعب مع ليستر سنة 2016."
+      },
+      {
+        "en": "My last-minute free kick against Nigeria sent my country to the AFCON 2019 final.",
+        "ar": "الفري كيك بتاعتي في آخر دقيقة قدام نيجيريا ودّت بلدي نهائي أمم أفريقيا 2019."
+      },
+      {
+        "en": "Algeria's captain who won the 2019 Africa Cup of Nations.",
+        "ar": "كابتن الجزائر اللي كسب أمم أفريقيا 2019."
+      }
+    ],
+    "career": [
+      "lehavre",
+      "leicester",
+      "mancity",
+      "alahlisaudi"
+    ],
+    "level": 2
+  },
+  {
+    "id": "hakimi",
+    "names": {
+      "en": "Achraf Hakimi",
+      "ar": "أشرف حكيمي"
+    },
+    "aliases": [
+      "hakimi",
+      "achraf hakimi",
+      "ashraf hakimi",
+      "حكيمي",
+      "اشرف حكيمي"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Madrid in 1998.",
+        "ar": "اتولدت في مدريد سنة 1998."
+      },
+      {
+        "en": "I came through Real Madrid's academy and was loaned to Dortmund.",
+        "ar": "طلعت من أكاديمية ريال مدريد واتعرت لدورتموند."
+      },
+      {
+        "en": "I won Serie A with Inter in 2021.",
+        "ar": "كسبت الدوري الإيطالي مع إنتر سنة 2021."
+      },
+      {
+        "en": "My Panenka penalty knocked Spain out of the 2022 World Cup.",
+        "ar": "ضربة الجزاء البانينكا بتاعتي طلّعت إسبانيا من كأس العالم 2022."
+      },
+      {
+        "en": "Morocco's star right-back who plays for PSG.",
+        "ar": "نجم المغرب في مركز الظهير الأيمن واللي بيلعب لباريس."
+      }
+    ],
+    "career": [
+      "realmadrid",
+      "dortmund",
+      "inter",
+      "psg"
+    ],
+    "level": 1
+  },
+  {
+    "id": "modric",
+    "names": {
+      "en": "Luka Modrić",
+      "ar": "لوكا مودريتش"
+    },
+    "aliases": [
+      "modric",
+      "luka modric",
+      "مودريتش",
+      "لوكا مودريتش",
+      "مودريش"
+    ],
+    "clues": [
+      {
+        "en": "As a child I became a refugee during the war in my country.",
+        "ar": "وأنا طفل بقيت لاجئ أثناء الحرب في بلدي."
+      },
+      {
+        "en": "I started at Dinamo Zagreb and then moved to Tottenham.",
+        "ar": "بدأت في دينامو زغرب وبعدين رحت توتنهام."
+      },
+      {
+        "en": "I led my country to the 2018 World Cup final.",
+        "ar": "قدت بلدي لنهائي كأس العالم 2018."
+      },
+      {
+        "en": "I won the 2018 Ballon d'Or, breaking the Messi–Ronaldo run.",
+        "ar": "كسبت الكرة الذهبية 2018 وكسرت سيطرة ميسي ورونالدو."
+      },
+      {
+        "en": "Croatian midfield maestro who won 6 Champions Leagues with Real Madrid.",
+        "ar": "مايسترو الوسط الكرواتي اللي كسب 6 دوري أبطال مع ريال مدريد."
+      }
+    ],
+    "career": [
+      "dinamozagreb",
+      "tottenham",
+      "realmadrid",
+      "acmilan"
+    ],
+    "level": 2
+  },
+  {
+    "id": "iniesta",
+    "names": {
+      "en": "Andrés Iniesta",
+      "ar": "أندريس إنييستا"
+    },
+    "aliases": [
+      "iniesta",
+      "andres iniesta",
+      "انيستا",
+      "إنييستا",
+      "انييستا",
+      "اندريس انييستا"
+    ],
+    "clues": [
+      {
+        "en": "I come from the small village of Fuentealbilla.",
+        "ar": "أنا من قرية صغيرة اسمها فوينتي ألبيا."
+      },
+      {
+        "en": "I joined La Masia academy at 12.",
+        "ar": "دخلت أكاديمية لا ماسيا وأنا عندي 12 سنة."
+      },
+      {
+        "en": "I later played in Japan for Vissel Kobe.",
+        "ar": "بعدين لعبت في اليابان لفيسيل كوبي."
+      },
+      {
+        "en": "I scored the winning goal in the 2010 World Cup final.",
+        "ar": "جبت هدف الفوز في نهائي كأس العالم 2010."
+      },
+      {
+        "en": "Barcelona's number 8 who formed a legendary midfield with Xavi.",
+        "ar": "رقم 8 برشلونة اللي عمل وسط أسطوري مع تشافي."
+      }
+    ],
+    "career": [
+      "barcelona",
+      "vissel"
+    ],
+    "level": 2
+  },
+  {
+    "id": "henry",
+    "names": {
+      "en": "Thierry Henry",
+      "ar": "تييري هنري"
+    },
+    "aliases": [
+      "henry",
+      "thierry henry",
+      "titi",
+      "هنري",
+      "تيري هنري",
+      "تييري هنري"
+    ],
+    "clues": [
+      {
+        "en": "I grew up in Les Ulis, near Paris.",
+        "ar": "اتربيت في ليه أولي جنب باريس."
+      },
+      {
+        "en": "I started at Monaco and had a short spell at Juventus.",
+        "ar": "بدأت في موناكو ولعبت فترة قصيرة في يوفنتوس."
+      },
+      {
+        "en": "I won the 1998 World Cup and Euro 2000.",
+        "ar": "كسبت كأس العالم 1998 ويورو 2000."
+      },
+      {
+        "en": "I was part of the 'Invincibles' who went a whole league season unbeaten.",
+        "ar": "كنت من 'اللي لا يُقهرون' اللي كملوا موسم الدوري من غير ولا هزيمة."
+      },
+      {
+        "en": "Arsenal's all-time top scorer, wore number 14.",
+        "ar": "الهداف التاريخي لآرسنال، لبست رقم 14."
+      }
+    ],
+    "career": [
+      "monaco",
+      "juventus",
+      "arsenal",
+      "barcelona",
+      "nyredbulls"
+    ],
+    "level": 2
+  },
+  {
+    "id": "drogba",
+    "names": {
+      "en": "Didier Drogba",
+      "ar": "ديدييه دروجبا"
+    },
+    "aliases": [
+      "drogba",
+      "didier drogba",
+      "دروجبا",
+      "دروغبا",
+      "ديدييه دروجبا"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Abidjan and moved to France as a child.",
+        "ar": "اتولدت في أبيدجان ورحت فرنسا وأنا صغير."
+      },
+      {
+        "en": "I played for Le Mans, Guingamp and Marseille.",
+        "ar": "لعبت للومان وجانجون ومارسيليا."
+      },
+      {
+        "en": "My appeal on TV in 2005 helped call for peace in my country's civil war.",
+        "ar": "ندائي في التلفزيون سنة 2005 ساعد في الدعوة للسلام وقت الحرب الأهلية في بلدي."
+      },
+      {
+        "en": "I scored the equaliser and the winning penalty in the 2012 Champions League final.",
+        "ar": "جبت هدف التعادل وضربة الجزاء الحاسمة في نهائي دوري الأبطال 2012."
+      },
+      {
+        "en": "Ivory Coast legend and Chelsea's number 11.",
+        "ar": "أسطورة كوت ديفوار ورقم 11 تشيلسي."
+      }
+    ],
+    "career": [
+      "lemans",
+      "guingamp",
+      "marseille",
+      "chelsea",
+      "shanghaishenhua",
+      "galatasaray",
+      "chelsea"
+    ],
+    "level": 2
+  },
+  {
+    "id": "etoo",
+    "names": {
+      "en": "Samuel Eto'o",
+      "ar": "صامويل إيتو"
+    },
+    "aliases": [
+      "etoo",
+      "eto'o",
+      "samuel etoo",
+      "samuel eto'o",
+      "ايتو",
+      "إيتو",
+      "صامويل ايتو"
+    ],
+    "clues": [
+      {
+        "en": "I joined Real Madrid at 16 but barely played for them.",
+        "ar": "انضميت لريال مدريد وأنا عندي 16 سنة بس تقريباً ما لعبتش."
+      },
+      {
+        "en": "I became a star at Mallorca.",
+        "ar": "اتعملت نجم في مايوركا."
+      },
+      {
+        "en": "I won back-to-back trebles with two different clubs (2009 and 2010).",
+        "ar": "كسبت الثلاثية مرتين ورا بعض مع ناديين مختلفين (2009 و2010)."
+      },
+      {
+        "en": "I was African Player of the Year four times.",
+        "ar": "كنت أحسن لاعب في أفريقيا 4 مرات."
+      },
+      {
+        "en": "Cameroon's legendary striker who later became president of its football federation.",
+        "ar": "مهاجم الكاميرون الأسطوري اللي بقى رئيس الاتحاد بتاعها."
+      }
+    ],
+    "career": [
+      "realmadrid",
+      "mallorca",
+      "barcelona",
+      "inter",
+      "anzhi",
+      "chelsea",
+      "everton"
+    ],
+    "level": 3
+  },
+  {
+    "id": "mane",
+    "names": {
+      "en": "Sadio Mané",
+      "ar": "ساديو ماني"
+    },
+    "aliases": [
+      "mane",
+      "sadio mane",
+      "ماني",
+      "ساديو ماني"
+    ],
+    "clues": [
+      {
+        "en": "I come from the village of Bambali and built a hospital and school there.",
+        "ar": "أنا من قرية بامبالي وبنيت فيها مستشفى ومدرسة."
+      },
+      {
+        "en": "I scored the fastest hat-trick in Premier League history (2 min 56 s) for Southampton.",
+        "ar": "جبت أسرع هاتريك في تاريخ الدوري الإنجليزي (دقيقتين و56 ثانية) مع ساوثهامبتون."
+      },
+      {
+        "en": "I formed a famous front three with Salah and Firmino.",
+        "ar": "عملت ثلاثي هجومي مشهور مع صلاح وفيرمينو."
+      },
+      {
+        "en": "I scored the winning penalty against Egypt in the AFCON 2021 final.",
+        "ar": "جبت ضربة الجزاء الحاسمة قدام مصر في نهائي أمم أفريقيا 2021."
+      },
+      {
+        "en": "Senegal's star forward.",
+        "ar": "نجم هجوم السنغال."
+      }
+    ],
+    "career": [
+      "metz",
+      "salzburg",
+      "southampton",
+      "liverpool",
+      "bayern",
+      "alnassr"
+    ],
+    "level": 1
+  },
+  {
+    "id": "pele",
+    "names": {
+      "en": "Pelé",
+      "ar": "بيليه"
+    },
+    "aliases": [
+      "pele",
+      "edson arantes do nascimento",
+      "بيليه",
+      "بيلية",
+      "بيلي"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Três Corações in 1940.",
+        "ar": "اتولدت في تريس كوراسويس سنة 1940."
+      },
+      {
+        "en": "I spent almost my whole career at Santos, then finished in New York.",
+        "ar": "قضيت تقريباً كل مشواري في سانتوس وختمت في نيويورك."
+      },
+      {
+        "en": "I played in my first World Cup at just 17, in 1958.",
+        "ar": "لعبت أول كأس عالم ليّا وأنا عندي 17 سنة بس، سنة 1958."
+      },
+      {
+        "en": "I am the only player to win three World Cups.",
+        "ar": "أنا اللاعب الوحيد اللي كسب كأس العالم 3 مرات."
+      },
+      {
+        "en": "Brazil's 'O Rei' (The King) number 10.",
+        "ar": "'الملك' رقم 10 البرازيل."
+      }
+    ],
+    "career": [
+      "santos",
+      "nycosmos"
+    ],
+    "level": 1
+  },
+  {
+    "id": "maradona",
+    "names": {
+      "en": "Diego Maradona",
+      "ar": "دييجو مارادونا"
+    },
+    "aliases": [
+      "maradona",
+      "diego maradona",
+      "مارادونا",
+      "دييجو مارادونا",
+      "دييغو مارادونا"
+    ],
+    "clues": [
+      {
+        "en": "I grew up in Villa Fiorito and started at Argentinos Juniors.",
+        "ar": "اتربيت في فيا فيوريتو وبدأت في أرجنتينوس جونيورز."
+      },
+      {
+        "en": "I played for Boca Juniors and Barcelona.",
+        "ar": "لعبت لبوكا جونيورز وبرشلونة."
+      },
+      {
+        "en": "I led Napoli to their first two Serie A titles.",
+        "ar": "قدت نابولي لأول لقبين دوري في تاريخه."
+      },
+      {
+        "en": "Against England in 1986 I scored the 'Hand of God' and the 'Goal of the Century'.",
+        "ar": "قدام إنجلترا سنة 1986 جبت 'يد الله' و'هدف القرن'."
+      },
+      {
+        "en": "Argentina's number 10 who won the 1986 World Cup as captain.",
+        "ar": "رقم 10 الأرجنتين اللي كسب كأس العالم 1986 كابتن."
+      }
+    ],
+    "career": [
+      "argentinosjrs",
+      "boca",
+      "barcelona",
+      "napoli",
+      "sevilla",
+      "newells",
+      "boca"
+    ],
+    "level": 1
+  },
+  {
+    "id": "debruyne",
+    "names": {
+      "en": "Kevin De Bruyne",
+      "ar": "كيفين دي بروين"
+    },
+    "aliases": [
+      "de bruyne",
+      "debruyne",
+      "kevin de bruyne",
+      "kdb",
+      "دي بروين",
+      "كيفين دي بروين",
+      "دى بروين"
+    ],
+    "clues": [
+      {
+        "en": "I started my career at Genk.",
+        "ar": "بدأت مشواري في جينك."
+      },
+      {
+        "en": "Chelsea let me go, then I was Bundesliga Player of the Year at Wolfsburg in 2015.",
+        "ar": "تشيلسي سابني، وبعدين بقيت أحسن لاعب في الدوري الألماني مع فولفسبورج 2015."
+      },
+      {
+        "en": "I won six Premier League titles with the same club.",
+        "ar": "كسبت الدوري الإنجليزي 6 مرات مع نفس النادي."
+      },
+      {
+        "en": "I won the treble in 2023.",
+        "ar": "كسبت الثلاثية سنة 2023."
+      },
+      {
+        "en": "Belgian playmaker, Manchester City legend known as KDB.",
+        "ar": "صانع ألعاب بلجيكي، أسطورة مانشستر سيتي واسمه المختصر KDB."
+      }
+    ],
+    "career": [
+      "genk",
+      "chelsea",
+      "wolfsburg",
+      "mancity",
+      "napoli"
+    ],
+    "level": 2
+  },
+  {
+    "id": "lewandowski",
+    "names": {
+      "en": "Robert Lewandowski",
+      "ar": "روبرت ليفاندوفسكي"
+    },
+    "aliases": [
+      "lewandowski",
+      "robert lewandowski",
+      "lewa",
+      "levandovski",
+      "ليفاندوفسكي",
+      "ليفا",
+      "روبرت ليفاندوفسكي"
+    ],
+    "clues": [
+      {
+        "en": "I started at Znicz Pruszków and then Lech Poznań.",
+        "ar": "بدأت في زنيتش بروشكوف وبعدين ليخ بوزنان."
+      },
+      {
+        "en": "I won two league titles with Borussia Dortmund.",
+        "ar": "كسبت الدوري مرتين مع بوروسيا دورتموند."
+      },
+      {
+        "en": "I once scored 5 goals in 9 minutes against Wolfsburg.",
+        "ar": "مرة جبت 5 أهداف في 9 دقايق قدام فولفسبورج."
+      },
+      {
+        "en": "In 2020-21 I broke Gerd Müller's record with 41 Bundesliga goals.",
+        "ar": "في موسم 2020-21 كسرت رقم جيرد مولر بـ 41 هدف في الدوري الألماني."
+      },
+      {
+        "en": "Poland's captain and striker for Bayern then Barcelona.",
+        "ar": "كابتن بولندا ومهاجم بايرن وبعدين برشلونة."
+      }
+    ],
+    "career": [
+      "lechpoznan",
+      "dortmund",
+      "bayern",
+      "barcelona"
+    ],
+    "level": 2
+  },
+  {
+    "id": "zlatan",
+    "names": {
+      "en": "Zlatan Ibrahimović",
+      "ar": "زلاتان إبراهيموفيتش"
+    },
+    "aliases": [
+      "zlatan",
+      "ibrahimovic",
+      "zlatan ibrahimovic",
+      "ibra",
+      "زلاتان",
+      "ابراهيموفيتش",
+      "إبرا",
+      "ابرا"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Malmö to parents from Bosnia and Croatia.",
+        "ar": "اتولدت في مالمو لأب وأم من البوسنة وكرواتيا."
+      },
+      {
+        "en": "My first big move abroad was to Ajax.",
+        "ar": "أول انتقال كبير ليّا برا بلدي كان لأياكس."
+      },
+      {
+        "en": "I played for Juventus, Inter, Barcelona, Milan, PSG and Manchester United.",
+        "ar": "لعبت ليوفنتوس وإنتر وبرشلونة وميلان وباريس ومانشستر يونايتد."
+      },
+      {
+        "en": "I scored a 30-metre bicycle kick against England in 2012.",
+        "ar": "جبت هدف مقصية من 30 متر في إنجلترا سنة 2012."
+      },
+      {
+        "en": "Sweden's tall striker who talks about himself in the third person.",
+        "ar": "مهاجم السويد الطويل اللي بيتكلم عن نفسه بصيغة الغايب."
+      }
+    ],
+    "career": [
+      "malmo",
+      "ajax",
+      "juventus",
+      "inter",
+      "barcelona",
+      "acmilan",
+      "psg",
+      "manutd",
+      "lagalaxy"
+    ],
+    "level": 2
+  },
+  {
+    "id": "buffon",
+    "names": {
+      "en": "Gianluigi Buffon",
+      "ar": "جيانلويجي بوفون"
+    },
+    "aliases": [
+      "buffon",
+      "gigi buffon",
+      "gianluigi buffon",
+      "بوفون",
+      "جيجي بوفون"
+    ],
+    "clues": [
+      {
+        "en": "I made my Serie A debut for Parma at 17.",
+        "ar": "لعبت أول ماتش ليّا في الدوري الإيطالي مع بارما وأنا عندي 17 سنة."
+      },
+      {
+        "en": "My 2001 transfer was a world record for a goalkeeper for many years.",
+        "ar": "انتقالي سنة 2001 كان أغلى صفقة لحارس مرمى لسنين طويلة."
+      },
+      {
+        "en": "I stayed with my club when it was relegated to Serie B in 2006.",
+        "ar": "فضلت مع ناديي لما نزل الدرجة التانية سنة 2006."
+      },
+      {
+        "en": "I won the 2006 World Cup.",
+        "ar": "كسبت كأس العالم 2006."
+      },
+      {
+        "en": "Italy and Juventus legendary goalkeeper, nicknamed 'Gigi'.",
+        "ar": "حارس إيطاليا ويوفنتوس الأسطوري، اسم الدلع 'جيجي'."
+      }
+    ],
+    "career": [
+      "parma",
+      "juventus",
+      "psg",
+      "juventus",
+      "parma"
+    ],
+    "level": 2
+  },
+  {
+    "id": "maldini",
+    "names": {
+      "en": "Paolo Maldini",
+      "ar": "باولو مالديني"
+    },
+    "aliases": [
+      "maldini",
+      "paolo maldini",
+      "مالديني",
+      "باولو مالديني"
+    ],
+    "clues": [
+      {
+        "en": "My father also captained the same club and won the European Cup.",
+        "ar": "أبويا كمان كان كابتن نفس النادي وكسب كأس أوروبا."
+      },
+      {
+        "en": "I played 25 seasons for just one club.",
+        "ar": "لعبت 25 موسم لنادي واحد بس."
+      },
+      {
+        "en": "I won the European Cup / Champions League five times.",
+        "ar": "كسبت كأس أوروبا / دوري الأبطال 5 مرات."
+      },
+      {
+        "en": "I lost the 1994 World Cup final on penalties.",
+        "ar": "خسرت نهائي كأس العالم 1994 بضربات الجزاء."
+      },
+      {
+        "en": "AC Milan's legendary defender and number 3.",
+        "ar": "مدافع ميلان الأسطوري ورقم 3."
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "beckham",
+    "names": {
+      "en": "David Beckham",
+      "ar": "ديفيد بيكهام"
+    },
+    "aliases": [
+      "beckham",
+      "david beckham",
+      "becks",
+      "بيكهام",
+      "ديفيد بيكهام"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Leytonstone, London, in 1975.",
+        "ar": "اتولدت في لايتونستون في لندن سنة 1975."
+      },
+      {
+        "en": "In 1996 I scored from the halfway line against Wimbledon.",
+        "ar": "سنة 1996 جبت هدف من نص الملعب في ويمبلدون."
+      },
+      {
+        "en": "I was sent off against Argentina at the 1998 World Cup.",
+        "ar": "اتطردت قدام الأرجنتين في كأس العالم 1998."
+      },
+      {
+        "en": "I played for Real Madrid, LA Galaxy, AC Milan and PSG.",
+        "ar": "لعبت لريال مدريد ولوس أنجلوس جالاكسي وميلان وباريس."
+      },
+      {
+        "en": "Manchester United's number 7, famous for free kicks, co-owner of Inter Miami.",
+        "ar": "رقم 7 مانشستر يونايتد، مشهور بالفري كيك، وشريك في ملكية إنتر ميامي."
+      }
+    ],
+    "career": [
+      "manutd",
+      "realmadrid",
+      "lagalaxy",
+      "acmilan",
+      "psg"
+    ],
+    "level": 1
+  },
+  {
+    "id": "rooney",
+    "names": {
+      "en": "Wayne Rooney",
+      "ar": "واين روني"
+    },
+    "aliases": [
+      "rooney",
+      "wayne rooney",
+      "روني",
+      "واين روني",
+      "وين روني"
+    ],
+    "clues": [
+      {
+        "en": "At 16 I scored a famous winner against Arsenal: 'Remember the name!'",
+        "ar": "وأنا عندي 16 سنة جبت هدف فوز مشهور في آرسنال: 'افتكروا الاسم ده!'"
+      },
+      {
+        "en": "I scored a hat-trick on my Champions League debut in 2004.",
+        "ar": "جبت هاتريك في أول ماتش ليّا في دوري الأبطال سنة 2004."
+      },
+      {
+        "en": "I later played in the USA for DC United.",
+        "ar": "بعدين لعبت في أمريكا لدي سي يونايتد."
+      },
+      {
+        "en": "I was England's all-time top scorer until Harry Kane passed me.",
+        "ar": "كنت الهداف التاريخي لإنجلترا لحد ما هاري كين عدّاني."
+      },
+      {
+        "en": "Manchester United's all-time top scorer with 253 goals.",
+        "ar": "الهداف التاريخي لمانشستر يونايتد بـ 253 هدف."
+      }
+    ],
+    "career": [
+      "everton",
+      "manutd",
+      "everton",
+      "dcunited",
+      "derby"
+    ],
+    "level": 2
+  },
+  {
+    "id": "r9",
+    "names": {
+      "en": "Ronaldo Nazário",
+      "ar": "رونالدو نازاريو"
+    },
+    "aliases": [
+      "ronaldo nazario",
+      "r9",
+      "o fenomeno",
+      "fenomeno",
+      "ronaldo brazil",
+      "رونالدو البرازيلي",
+      "الظاهرة",
+      "رونالدو نازاريو",
+      "ronaldo",
+      "رونالدو"
+    ],
+    "clues": [
+      {
+        "en": "I started at Cruzeiro and was in the 1994 World Cup squad at 17 without playing.",
+        "ar": "بدأت في كروزيرو وكنت في قايمة كأس العالم 1994 وأنا 17 سنة من غير ما ألعب."
+      },
+      {
+        "en": "I played for PSV, Barcelona and Inter.",
+        "ar": "لعبت لآيندهوفن وبرشلونة وإنتر."
+      },
+      {
+        "en": "I won the Ballon d'Or in 1997 and 2002.",
+        "ar": "كسبت الكرة الذهبية سنة 1997 و2002."
+      },
+      {
+        "en": "I scored both goals in the 2002 World Cup final.",
+        "ar": "جبت الهدفين في نهائي كأس العالم 2002."
+      },
+      {
+        "en": "Brazil's striker nicknamed 'O Fenômeno' (The Phenomenon), R9.",
+        "ar": "مهاجم البرازيل اللي لقبه 'الظاهرة'، R9."
+      }
+    ],
+    "career": [
+      "cruzeiro",
+      "psv",
+      "barcelona",
+      "inter",
+      "realmadrid",
+      "acmilan",
+      "corinthians"
+    ],
+    "level": 2
+  },
+  {
+    "id": "benzema",
+    "names": {
+      "en": "Karim Benzema",
+      "ar": "كريم بنزيما"
+    },
+    "aliases": [
+      "benzema",
+      "karim benzema",
+      "بنزيما",
+      "كريم بنزيما"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Lyon to a family of Algerian origin.",
+        "ar": "اتولدت في ليون لعيلة أصولها جزائرية."
+      },
+      {
+        "en": "I won four league titles with my hometown club before moving to Spain in 2009.",
+        "ar": "كسبت الدوري 4 مرات مع نادي مدينتي قبل ما أروح إسبانيا سنة 2009."
+      },
+      {
+        "en": "I won five Champions Leagues.",
+        "ar": "كسبت دوري الأبطال 5 مرات."
+      },
+      {
+        "en": "I won the 2022 Ballon d'Or.",
+        "ar": "كسبت الكرة الذهبية 2022."
+      },
+      {
+        "en": "French striker who wore Real Madrid's number 9, then joined Al Ittihad.",
+        "ar": "مهاجم فرنسي لبس رقم 9 ريال مدريد، وبعدين راح الاتحاد."
+      }
+    ],
+    "career": [
+      "lyon",
+      "realmadrid",
+      "alittihad"
+    ],
+    "level": 2
+  },
+  {
+    "id": "vandijk",
+    "names": {
+      "en": "Virgil van Dijk",
+      "ar": "فيرجيل فان دايك"
+    },
+    "aliases": [
+      "van dijk",
+      "vandijk",
+      "virgil van dijk",
+      "virgil",
+      "فان دايك",
+      "فيرجيل فان دايك",
+      "فان دايك"
+    ],
+    "clues": [
+      {
+        "en": "As a teenager I worked as a dishwasher in a restaurant.",
+        "ar": "وأنا مراهق اشتغلت أغسل أطباق في مطعم."
+      },
+      {
+        "en": "I played for Groningen and then Celtic in Scotland.",
+        "ar": "لعبت لجرونينجن وبعدين سيلتيك في اسكتلندا."
+      },
+      {
+        "en": "In 2018 I became the most expensive defender in the world at the time.",
+        "ar": "سنة 2018 بقيت أغلى مدافع في العالم وقتها."
+      },
+      {
+        "en": "I finished second in the 2019 Ballon d'Or behind Messi.",
+        "ar": "جيت تاني في الكرة الذهبية 2019 ورا ميسي."
+      },
+      {
+        "en": "Dutch centre-back and Liverpool captain.",
+        "ar": "قلب دفاع هولندي وكابتن ليفربول."
+      }
+    ],
+    "career": [
+      "groningen",
+      "celtic",
+      "southampton",
+      "liverpool"
+    ],
+    "level": 2
+  },
+  {
+    "id": "ahmedhassan",
+    "names": {
+      "en": "Ahmed Hassan",
+      "ar": "أحمد حسن"
+    },
+    "aliases": [
+      "ahmed hassan",
+      "ahmed hasan",
+      "احمد حسن",
+      "أحمد حسن",
+      "العميد",
+      "عميد لاعبي العالم"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Maghagha, Minya.",
+        "ar": "اتولدت في مغاغة في المنيا."
+      },
+      {
+        "en": "I spent years in Turkey, including at Beşiktaş, and then played for Anderlecht.",
+        "ar": "قضيت سنين في تركيا منها بشكتاش، وبعدين لعبت لأندرلخت."
+      },
+      {
+        "en": "I won the Africa Cup of Nations four times.",
+        "ar": "كسبت أمم أفريقيا 4 مرات."
+      },
+      {
+        "en": "I played for both Al Ahly and Zamalek.",
+        "ar": "لعبت للأهلي والزمالك."
+      },
+      {
+        "en": "Egypt's most-capped player, nicknamed 'The Dean'.",
+        "ar": "أكتر لاعب مصري لعب ماتشات دولية، لقبي 'العميد'."
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "khatib",
+    "names": {
+      "en": "Mahmoud El Khatib",
+      "ar": "محمود الخطيب"
+    },
+    "aliases": [
+      "el khatib",
+      "khatib",
+      "mahmoud el khatib",
+      "mahmoud elkhatib",
+      "bibo",
+      "الخطيب",
+      "محمود الخطيب",
+      "بيبو"
+    ],
+    "clues": [
+      {
+        "en": "I spent my whole playing career at one club.",
+        "ar": "قضيت كل مشواري كلاعب في نادي واحد."
+      },
+      {
+        "en": "I was named African Footballer of the Year in 1983.",
+        "ar": "اتختارت أحسن لاعب في أفريقيا سنة 1983."
+      },
+      {
+        "en": "I won the 1986 Africa Cup of Nations with Egypt.",
+        "ar": "كسبت أمم أفريقيا 1986 مع مصر."
+      },
+      {
+        "en": "I was elected president of my club in 2017.",
+        "ar": "اتنتخبت رئيس ناديي سنة 2017."
+      },
+      {
+        "en": "Al Ahly legend nicknamed 'Bibo'.",
+        "ar": "أسطورة الأهلي، اسم الدلع 'بيبو'."
+      }
+    ],
+    "level": 3
+  },
+  {
+    "id": "pirlo",
+    "names": {
+      "en": "Andrea Pirlo",
+      "ar": "أندريا بيرلو"
+    },
+    "aliases": [
+      "pirlo",
+      "andrea pirlo",
+      "بيرلو",
+      "اندريا بيرلو"
+    ],
+    "clues": [
+      {
+        "en": "I started my career at Brescia.",
+        "ar": "بدأت مشواري في بريشيا."
+      },
+      {
+        "en": "I moved from Inter to their city rivals and became a deep-lying playmaker.",
+        "ar": "انتقلت من إنتر لغريمه في نفس المدينة وبقيت صانع ألعاب من ورا."
+      },
+      {
+        "en": "I won the 2006 World Cup.",
+        "ar": "كسبت كأس العالم 2006."
+      },
+      {
+        "en": "My cheeky Panenka penalty against England at Euro 2012 became famous.",
+        "ar": "ضربة الجزاء البانينكا بتاعتي قدام إنجلترا في يورو 2012 بقت مشهورة."
+      },
+      {
+        "en": "Bearded Italian maestro who played for Milan and Juventus.",
+        "ar": "المايسترو الإيطالي صاحب الدقن اللي لعب لميلان ويوفنتوس."
+      }
+    ],
+    "career": [
+      "brescia",
+      "inter",
+      "acmilan",
+      "juventus",
+      "nycfc"
+    ],
+    "level": 3
+  },
+  {
+    "id": "ramos",
+    "names": {
+      "en": "Sergio Ramos",
+      "ar": "سيرجيو راموس"
+    },
+    "aliases": [
+      "ramos",
+      "sergio ramos",
+      "راموس",
+      "سيرجيو راموس"
+    ],
+    "clues": [
+      {
+        "en": "I am from Camas, near Seville, and started at my local big club.",
+        "ar": "أنا من كاماس جنب إشبيلية وبدأت في النادي الكبير في مدينتي."
+      },
+      {
+        "en": "I won the 2010 World Cup and two European Championships.",
+        "ar": "كسبت كأس العالم 2010 وبطولتين أمم أوروبا."
+      },
+      {
+        "en": "I scored a 92:48 header to equalise in the 2014 Champions League final.",
+        "ar": "جبت هدف التعادل بالراس في الدقيقة 92:48 في نهائي دوري الأبطال 2014."
+      },
+      {
+        "en": "I captained Real Madrid for years.",
+        "ar": "كنت كابتن ريال مدريد سنين."
+      },
+      {
+        "en": "Spanish defender, Real Madrid's number 4.",
+        "ar": "مدافع إسباني، رقم 4 ريال مدريد."
+      }
+    ],
+    "career": [
+      "sevilla",
+      "realmadrid",
+      "psg",
+      "sevilla",
+      "monterrey"
+    ],
+    "level": 2
+  },
+  {
+    "id": "neuer",
+    "names": {
+      "en": "Manuel Neuer",
+      "ar": "مانويل نوير"
+    },
+    "aliases": [
+      "neuer",
+      "manuel neuer",
+      "نوير",
+      "مانويل نوير"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Gelsenkirchen and started at my hometown club.",
+        "ar": "اتولدت في جيلسنكيرشن وبدأت في نادي مدينتي."
+      },
+      {
+        "en": "I moved to Munich in 2011.",
+        "ar": "انتقلت لميونخ سنة 2011."
+      },
+      {
+        "en": "I am famous for being a 'sweeper-keeper'.",
+        "ar": "مشهور إني حارس بيلعب كمان كليبرو."
+      },
+      {
+        "en": "I won the 2014 World Cup and the Golden Glove.",
+        "ar": "كسبت كأس العالم 2014 والقفاز الذهبي."
+      },
+      {
+        "en": "Germany and Bayern Munich goalkeeper.",
+        "ar": "حارس ألمانيا وبايرن ميونخ."
+      }
+    ],
+    "career": [
+      "schalke",
+      "bayern"
+    ],
+    "level": 2
+  },
+  {
+    "id": "marmoush",
+    "names": {
+      "en": "Omar Marmoush",
+      "ar": "عمر مرموش"
+    },
+    "aliases": [
+      "marmoush",
+      "omar marmoush",
+      "مرموش",
+      "عمر مرموش"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Cairo in 1999 and started at Wadi Degla.",
+        "ar": "اتولدت في القاهرة سنة 1999 وبدأت في وادي دجلة."
+      },
+      {
+        "en": "I joined Wolfsburg and was loaned to St. Pauli and Stuttgart.",
+        "ar": "رحت فولفسبورج واتعرت لسانت باولي وشتوتجارت."
+      },
+      {
+        "en": "I had a breakout season at Eintracht Frankfurt in 2024-25.",
+        "ar": "انفجرت موسم 2024-25 مع آينتراخت فرانكفورت."
+      },
+      {
+        "en": "I moved to Manchester City in January 2025.",
+        "ar": "انتقلت لمانشستر سيتي في يناير 2025."
+      },
+      {
+        "en": "Egyptian forward who plays alongside Salah for the national team.",
+        "ar": "مهاجم مصري بيلعب جنب صلاح في المنتخب."
+      }
+    ],
+    "career": [
+      "wadidegla",
+      "wolfsburg",
+      "stpauli",
+      "stuttgart",
+      "frankfurt",
+      "mancity"
+    ],
+    "level": 2
+  },
+  {
+    "id": "yamal",
+    "names": {
+      "en": "Lamine Yamal",
+      "ar": "لامين يامال"
+    },
+    "aliases": [
+      "yamal",
+      "lamine yamal",
+      "lamine",
+      "يامال",
+      "لامين يامال",
+      "لامين"
+    ],
+    "clues": [
+      {
+        "en": "There is a famous baby photo of me being bathed by a world-famous footballer.",
+        "ar": "فيه صورة مشهورة ليّا وأنا بيبي ولاعب عالمي بيحممني."
+      },
+      {
+        "en": "My father is Moroccan and my mother is from Equatorial Guinea.",
+        "ar": "أبويا مغربي وأمي من غينيا الاستوائية."
+      },
+      {
+        "en": "I was born in 2007 and grew up in Rocafonda, Mataró.",
+        "ar": "اتولدت سنة 2007 واتربيت في روكافوندا في ماتارو."
+      },
+      {
+        "en": "I became the youngest scorer in European Championship history at Euro 2024.",
+        "ar": "بقيت أصغر هداف في تاريخ أمم أوروبا في يورو 2024."
+      },
+      {
+        "en": "Spain's teenage winger who won Euro 2024, Barcelona star.",
+        "ar": "جناح إسبانيا الصغير اللي كسب يورو 2024، نجم برشلونة."
+      }
+    ],
+    "level": 1
+  },
+  {
+    "id": "bellingham",
+    "names": {
+      "en": "Jude Bellingham",
+      "ar": "جود بيلينجهام"
+    },
+    "aliases": [
+      "bellingham",
+      "jude bellingham",
+      "jude",
+      "بيلينجهام",
+      "جود بيلينجهام",
+      "بلينجهام"
+    ],
+    "clues": [
+      {
+        "en": "My first club retired my shirt number 22 when I was only 17.",
+        "ar": "أول نادي ليّا قفل رقم 22 بتاعي وأنا عندي 17 سنة بس."
+      },
+      {
+        "en": "I moved to Borussia Dortmund in 2020.",
+        "ar": "انتقلت لبوروسيا دورتموند سنة 2020."
+      },
+      {
+        "en": "I joined Real Madrid in 2023 and won La Liga in my first season.",
+        "ar": "انضميت لريال مدريد سنة 2023 وكسبت الدوري في أول موسم."
+      },
+      {
+        "en": "My overhead kick in stoppage time saved my country against Slovakia at Euro 2024.",
+        "ar": "المقصية بتاعتي في الوقت بدل الضايع أنقذت بلدي قدام سلوفاكيا في يورو 2024."
+      },
+      {
+        "en": "English midfielder with the arms-wide celebration.",
+        "ar": "لاعب وسط إنجليزي احتفاله بيفتح دراعاته."
+      }
+    ],
+    "career": [
+      "birmingham",
+      "dortmund",
+      "realmadrid"
+    ],
+    "level": 2
+  },
+  {
+    "id": "xavi",
+    "names": {
+      "en": "Xavi Hernández",
+      "ar": "تشافي هيرنانديز"
+    },
+    "aliases": [
+      "xavi",
+      "xavi hernandez",
+      "chavi",
+      "تشافي",
+      "شافي",
+      "تشافي هيرنانديز"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Terrassa in 1980 and joined La Masia at 11.",
+        "ar": "اتولدت في تيراسا سنة 1980 ودخلت لا ماسيا وأنا عندي 11 سنة."
+      },
+      {
+        "en": "I later played in Qatar for Al Sadd.",
+        "ar": "بعدين لعبت في قطر للسد."
+      },
+      {
+        "en": "I was named player of the tournament at Euro 2008.",
+        "ar": "اتختارت أحسن لاعب في يورو 2008."
+      },
+      {
+        "en": "I won the 2010 World Cup and later coached my old club.",
+        "ar": "كسبت كأس العالم 2010 وبعدين دربت ناديي القديم."
+      },
+      {
+        "en": "Barcelona's number 6, master of tiki-taka.",
+        "ar": "رقم 6 برشلونة، أستاذ التيكي تاكا."
+      }
+    ],
+    "level": 2
+  },
+  {
+    "id": "batistuta",
+    "names": {
+      "en": "Gabriel Batistuta",
+      "ar": "جابرييل باتيستوتا"
+    },
+    "aliases": [
+      "batistuta",
+      "batigol",
+      "gabriel batistuta",
+      "باتيستوتا",
+      "باتي جول",
+      "باتيجول"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Reconquista, Argentina, in 1969.",
+        "ar": "اتولدت في ريكونكيستا في الأرجنتين سنة 1969."
+      },
+      {
+        "en": "I played for Newell's Old Boys, River Plate and Boca Juniors.",
+        "ar": "لعبت لنيولز أولد بويز وريفر بليت وبوكا جونيورز."
+      },
+      {
+        "en": "I stayed with Fiorentina when they were relegated to Serie B in 1993.",
+        "ar": "فضلت مع فيورنتينا لما نزلت الدرجة التانية سنة 1993."
+      },
+      {
+        "en": "I finally won Serie A with Roma in 2001.",
+        "ar": "أخيراً كسبت الدوري الإيطالي مع روما سنة 2001."
+      },
+      {
+        "en": "Argentina's striker nicknamed 'Batigol'.",
+        "ar": "مهاجم الأرجنتين اللي لقبه 'باتي جول'."
+      }
+    ],
+    "career": [
+      "newells",
+      "river",
+      "boca",
+      "fiorentina",
+      "roma",
+      "inter",
+      "alarabi"
+    ],
+    "level": 3
+  },
+  {
+    "id": "baggio",
+    "names": {
+      "en": "Roberto Baggio",
+      "ar": "روبرتو باجيو"
+    },
+    "aliases": [
+      "baggio",
+      "roberto baggio",
+      "باجيو",
+      "روبرتو باجيو"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Caldogno in 1967 and started at Vicenza.",
+        "ar": "اتولدت في كالدونيو سنة 1967 وبدأت في فيتشنزا."
+      },
+      {
+        "en": "My transfer from Fiorentina to Juventus in 1990 caused riots in Florence.",
+        "ar": "انتقالي من فيورنتينا ليوفنتوس سنة 1990 عمل مظاهرات في فلورنسا."
+      },
+      {
+        "en": "I won the Ballon d'Or in 1993.",
+        "ar": "كسبت الكرة الذهبية سنة 1993."
+      },
+      {
+        "en": "I missed the decisive penalty in the 1994 World Cup final.",
+        "ar": "ضيعت ضربة الجزاء الحاسمة في نهائي كأس العالم 1994."
+      },
+      {
+        "en": "Italian number 10 known as 'The Divine Ponytail'.",
+        "ar": "رقم 10 إيطاليا المشهور بـ 'ذيل الحصان الإلهي'."
+      }
+    ],
+    "career": [
+      "vicenza",
+      "fiorentina",
+      "juventus",
+      "acmilan",
+      "bologna",
+      "inter",
+      "brescia"
+    ],
+    "level": 3
+  },
+  {
+    "id": "cafu",
+    "names": {
+      "en": "Cafu",
+      "ar": "كافو"
+    },
+    "aliases": [
+      "cafu",
+      "كافو"
+    ],
+    "clues": [
+      {
+        "en": "I grew up in Jardim Irene, São Paulo, and was rejected by several youth academies.",
+        "ar": "اتربيت في جارديم إيريني في ساو باولو واترفضت من كذا أكاديمية."
+      },
+      {
+        "en": "I won the Copa Libertadores twice with São Paulo.",
+        "ar": "كسبت كوبا ليبرتادوريس مرتين مع ساو باولو."
+      },
+      {
+        "en": "I won Serie A with Roma in 2001 and the Champions League with Milan in 2007.",
+        "ar": "كسبت الدوري الإيطالي مع روما 2001 ودوري الأبطال مع ميلان 2007."
+      },
+      {
+        "en": "I am the only player to play in three consecutive World Cup finals.",
+        "ar": "أنا اللاعب الوحيد اللي لعب 3 نهائيات كأس عالم ورا بعض."
+      },
+      {
+        "en": "Brazil's right-back who lifted the 2002 World Cup as captain.",
+        "ar": "ظهير البرازيل الأيمن اللي رفع كأس العالم 2002 كابتن."
+      }
+    ],
+    "career": [
+      "saopaulo",
+      "zaragoza",
+      "palmeiras",
+      "roma",
+      "acmilan"
+    ],
+    "level": 3
+  },
+  {
+    "id": "cantona",
+    "names": {
+      "en": "Eric Cantona",
+      "ar": "إيريك كانتونا"
+    },
+    "aliases": [
+      "cantona",
+      "eric cantona",
+      "king eric",
+      "كانتونا",
+      "ايريك كانتونا"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Marseille in 1966 and started at Auxerre.",
+        "ar": "اتولدت في مارسيليا سنة 1966 وبدأت في أوكسير."
+      },
+      {
+        "en": "I won the English league with Leeds in 1992 before moving to their rivals.",
+        "ar": "كسبت الدوري الإنجليزي مع ليدز سنة 1992 قبل ما أروح لغريمهم."
+      },
+      {
+        "en": "I was banned for months after a kung-fu kick on a fan in 1995.",
+        "ar": "اتوقفت شهور بعد ضربة كونغ فو لمشجع سنة 1995."
+      },
+      {
+        "en": "I always played with my collar turned up, and later became an actor.",
+        "ar": "كنت دايماً بلعب والياقة مرفوعة، وبعدين بقيت ممثل."
+      },
+      {
+        "en": "Manchester United's French number 7 called 'King Eric'.",
+        "ar": "رقم 7 مانشستر يونايتد الفرنساوي، لقبي 'الملك إيريك'."
+      }
+    ],
+    "career": [
+      "auxerre",
+      "marseille",
+      "nimes",
+      "leeds",
+      "manutd"
+    ],
+    "level": 3
+  },
+  {
+    "id": "weah",
+    "names": {
+      "en": "George Weah",
+      "ar": "جورج ويا"
+    },
+    "aliases": [
+      "weah",
+      "george weah",
+      "ويا",
+      "جورج ويا",
+      "وياه"
+    ],
+    "clues": [
+      {
+        "en": "Arsène Wenger brought me to Europe, to Monaco.",
+        "ar": "أرسين فينجر جابني أوروبا، لموناكو."
+      },
+      {
+        "en": "I played for PSG before moving to Italy.",
+        "ar": "لعبت لباريس سان جيرمان قبل ما أروح إيطاليا."
+      },
+      {
+        "en": "I scored a famous solo goal running the full length of the pitch against Verona in 1996.",
+        "ar": "جبت هدف مشهور جريت فيه الملعب كله لوحدي قدام فيرونا سنة 1996."
+      },
+      {
+        "en": "I am the only African to win the Ballon d'Or (1995).",
+        "ar": "أنا الأفريقي الوحيد اللي كسب الكرة الذهبية (1995)."
+      },
+      {
+        "en": "AC Milan striker who later became President of Liberia.",
+        "ar": "مهاجم ميلان اللي بقى بعد كده رئيس ليبيريا."
+      }
+    ],
+    "career": [
+      "monaco",
+      "psg",
+      "acmilan",
+      "chelsea",
+      "mancity",
+      "marseille"
+    ],
+    "level": 3
+  },
+  {
+    "id": "vanbasten",
+    "names": {
+      "en": "Marco van Basten",
+      "ar": "ماركو فان باستن"
+    },
+    "aliases": [
+      "van basten",
+      "vanbasten",
+      "marco van basten",
+      "فان باستن",
+      "ماركو فان باستن"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Utrecht in 1964.",
+        "ar": "اتولدت في أوتريخت سنة 1964."
+      },
+      {
+        "en": "I came through at Ajax under Johan Cruyff.",
+        "ar": "طلعت في أياكس تحت قيادة يوهان كرويف."
+      },
+      {
+        "en": "I scored an incredible volley in the Euro 1988 final.",
+        "ar": "جبت فولي خرافي في نهائي يورو 1988."
+      },
+      {
+        "en": "I won the Ballon d'Or three times, then an ankle injury ended my career at 28.",
+        "ar": "كسبت الكرة الذهبية 3 مرات، وبعدين إصابة في الكاحل أنهت مشواري وأنا 28 سنة."
+      },
+      {
+        "en": "Dutch striker, AC Milan legend.",
+        "ar": "مهاجم هولندي، أسطورة ميلان."
+      }
+    ],
+    "career": [
+      "ajax",
+      "acmilan"
+    ],
+    "level": 3
+  },
+  {
+    "id": "stoichkov",
+    "names": {
+      "en": "Hristo Stoichkov",
+      "ar": "خريستو ستويتشكوف"
+    },
+    "aliases": [
+      "stoichkov",
+      "hristo stoichkov",
+      "stoitchkov",
+      "ستويتشكوف",
+      "ستويشكوف",
+      "خريستو ستويتشكوف"
+    ],
+    "clues": [
+      {
+        "en": "I was born in Plovdiv in 1966.",
+        "ar": "اتولدت في بلوفديف سنة 1966."
+      },
+      {
+        "en": "I was banned after a brawl in my country's 1985 cup final.",
+        "ar": "اتوقفت بعد خناقة في نهائي كاس بلدي سنة 1985."
+      },
+      {
+        "en": "I was part of Johan Cruyff's 'Dream Team' that won the 1992 European Cup.",
+        "ar": "كنت في 'فريق الأحلام' بتاع كرويف اللي كسب كأس أوروبا 1992."
+      },
+      {
+        "en": "I shared the 1994 World Cup Golden Boot and won the 1994 Ballon d'Or.",
+        "ar": "اتقاسمت لقب هداف كأس العالم 1994 وكسبت الكرة الذهبية 1994."
+      },
+      {
+        "en": "Bulgaria's greatest player, Barcelona forward.",
+        "ar": "أعظم لاعب في تاريخ بلغاريا، مهاجم برشلونة."
+      }
+    ],
+    "career": [
+      "cskasofia",
+      "barcelona",
+      "parma",
+      "barcelona",
+      "alnassr",
+      "chicagofire"
+    ],
+    "level": 3
+  }
+]

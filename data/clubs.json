@@ -1,0 +1,386 @@
+{
+  "mokawloon": {
+    "en": "El Mokawloon (Arab Contractors) 🇪🇬",
+    "ar": "المقاولون العرب 🇪🇬"
+  },
+  "basel": {
+    "en": "FC Basel 🇨🇭",
+    "ar": "بازل 🇨🇭"
+  },
+  "chelsea": {
+    "en": "Chelsea 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "تشيلسي 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "fiorentina": {
+    "en": "Fiorentina 🇮🇹",
+    "ar": "فيورنتينا 🇮🇹"
+  },
+  "roma": {
+    "en": "AS Roma 🇮🇹",
+    "ar": "روما 🇮🇹"
+  },
+  "liverpool": {
+    "en": "Liverpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "ليفربول 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "sporting": {
+    "en": "Sporting CP 🇵🇹",
+    "ar": "سبورتنج لشبونة 🇵🇹"
+  },
+  "manutd": {
+    "en": "Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "مانشستر يونايتد 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "realmadrid": {
+    "en": "Real Madrid 🇪🇸",
+    "ar": "ريال مدريد 🇪🇸"
+  },
+  "juventus": {
+    "en": "Juventus 🇮🇹",
+    "ar": "يوفنتوس 🇮🇹"
+  },
+  "alnassr": {
+    "en": "Al Nassr 🇸🇦",
+    "ar": "النصر 🇸🇦"
+  },
+  "cannes": {
+    "en": "AS Cannes 🇫🇷",
+    "ar": "كان 🇫🇷"
+  },
+  "bordeaux": {
+    "en": "Bordeaux 🇫🇷",
+    "ar": "بوردو 🇫🇷"
+  },
+  "gremio": {
+    "en": "Grêmio 🇧🇷",
+    "ar": "جريميو 🇧🇷"
+  },
+  "psg": {
+    "en": "Paris Saint-Germain 🇫🇷",
+    "ar": "باريس سان جيرمان 🇫🇷"
+  },
+  "barcelona": {
+    "en": "FC Barcelona 🇪🇸",
+    "ar": "برشلونة 🇪🇸"
+  },
+  "acmilan": {
+    "en": "AC Milan 🇮🇹",
+    "ar": "ميلان 🇮🇹"
+  },
+  "flamengo": {
+    "en": "Flamengo 🇧🇷",
+    "ar": "فلامنجو 🇧🇷"
+  },
+  "atleticomineiro": {
+    "en": "Atlético Mineiro 🇧🇷",
+    "ar": "أتلتيكو مينيرو 🇧🇷"
+  },
+  "monaco": {
+    "en": "AS Monaco 🇲🇨",
+    "ar": "موناكو 🇲🇨"
+  },
+  "molde": {
+    "en": "Molde 🇳🇴",
+    "ar": "مولده 🇳🇴"
+  },
+  "salzburg": {
+    "en": "Red Bull Salzburg 🇦🇹",
+    "ar": "ريد بول سالزبورج 🇦🇹"
+  },
+  "dortmund": {
+    "en": "Borussia Dortmund 🇩🇪",
+    "ar": "بوروسيا دورتموند 🇩🇪"
+  },
+  "mancity": {
+    "en": "Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "مانشستر سيتي 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "santos": {
+    "en": "Santos 🇧🇷",
+    "ar": "سانتوس 🇧🇷"
+  },
+  "alhilal": {
+    "en": "Al Hilal 🇸🇦",
+    "ar": "الهلال 🇸🇦"
+  },
+  "lehavre": {
+    "en": "Le Havre 🇫🇷",
+    "ar": "لوهافر 🇫🇷"
+  },
+  "leicester": {
+    "en": "Leicester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "ليستر سيتي 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "alahlisaudi": {
+    "en": "Al Ahli (Saudi) 🇸🇦",
+    "ar": "الأهلي السعودي 🇸🇦"
+  },
+  "inter": {
+    "en": "Inter Milan 🇮🇹",
+    "ar": "إنتر ميلان 🇮🇹"
+  },
+  "dinamozagreb": {
+    "en": "Dinamo Zagreb 🇭🇷",
+    "ar": "دينامو زغرب 🇭🇷"
+  },
+  "tottenham": {
+    "en": "Tottenham Hotspur 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "توتنهام 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "vissel": {
+    "en": "Vissel Kobe 🇯🇵",
+    "ar": "فيسيل كوبي 🇯🇵"
+  },
+  "arsenal": {
+    "en": "Arsenal 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "آرسنال 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "nyredbulls": {
+    "en": "New York Red Bulls 🇺🇸",
+    "ar": "نيويورك ريد بولز 🇺🇸"
+  },
+  "lemans": {
+    "en": "Le Mans 🇫🇷",
+    "ar": "لومان 🇫🇷"
+  },
+  "guingamp": {
+    "en": "Guingamp 🇫🇷",
+    "ar": "جانجون 🇫🇷"
+  },
+  "marseille": {
+    "en": "Marseille 🇫🇷",
+    "ar": "مارسيليا 🇫🇷"
+  },
+  "shanghaishenhua": {
+    "en": "Shanghai Shenhua 🇨🇳",
+    "ar": "شنغهاي شينهوا 🇨🇳"
+  },
+  "galatasaray": {
+    "en": "Galatasaray 🇹🇷",
+    "ar": "جالطة سراي 🇹🇷"
+  },
+  "mallorca": {
+    "en": "RCD Mallorca 🇪🇸",
+    "ar": "مايوركا 🇪🇸"
+  },
+  "anzhi": {
+    "en": "Anzhi Makhachkala 🇷🇺",
+    "ar": "أنجي ماخاتشكالا 🇷🇺"
+  },
+  "everton": {
+    "en": "Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "إيفرتون 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "metz": {
+    "en": "FC Metz 🇫🇷",
+    "ar": "ميتز 🇫🇷"
+  },
+  "southampton": {
+    "en": "Southampton 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "ساوثهامبتون 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "bayern": {
+    "en": "Bayern Munich 🇩🇪",
+    "ar": "بايرن ميونخ 🇩🇪"
+  },
+  "nycosmos": {
+    "en": "New York Cosmos 🇺🇸",
+    "ar": "نيويورك كوزموس 🇺🇸"
+  },
+  "argentinosjrs": {
+    "en": "Argentinos Juniors 🇦🇷",
+    "ar": "أرجنتينوس جونيورز 🇦🇷"
+  },
+  "boca": {
+    "en": "Boca Juniors 🇦🇷",
+    "ar": "بوكا جونيورز 🇦🇷"
+  },
+  "napoli": {
+    "en": "Napoli 🇮🇹",
+    "ar": "نابولي 🇮🇹"
+  },
+  "sevilla": {
+    "en": "Sevilla 🇪🇸",
+    "ar": "إشبيلية 🇪🇸"
+  },
+  "newells": {
+    "en": "Newell's Old Boys 🇦🇷",
+    "ar": "نيولز أولد بويز 🇦🇷"
+  },
+  "genk": {
+    "en": "KRC Genk 🇧🇪",
+    "ar": "جينك 🇧🇪"
+  },
+  "wolfsburg": {
+    "en": "VfL Wolfsburg 🇩🇪",
+    "ar": "فولفسبورج 🇩🇪"
+  },
+  "lechpoznan": {
+    "en": "Lech Poznań 🇵🇱",
+    "ar": "ليخ بوزنان 🇵🇱"
+  },
+  "malmo": {
+    "en": "Malmö FF 🇸🇪",
+    "ar": "مالمو 🇸🇪"
+  },
+  "ajax": {
+    "en": "Ajax 🇳🇱",
+    "ar": "أياكس 🇳🇱"
+  },
+  "lagalaxy": {
+    "en": "LA Galaxy 🇺🇸",
+    "ar": "لوس أنجلوس جالاكسي 🇺🇸"
+  },
+  "parma": {
+    "en": "Parma 🇮🇹",
+    "ar": "بارما 🇮🇹"
+  },
+  "dcunited": {
+    "en": "DC United 🇺🇸",
+    "ar": "دي سي يونايتد 🇺🇸"
+  },
+  "derby": {
+    "en": "Derby County 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "ديربي كاونتي 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "cruzeiro": {
+    "en": "Cruzeiro 🇧🇷",
+    "ar": "كروزيرو 🇧🇷"
+  },
+  "psv": {
+    "en": "PSV Eindhoven 🇳🇱",
+    "ar": "بي إس في آيندهوفن 🇳🇱"
+  },
+  "corinthians": {
+    "en": "Corinthians 🇧🇷",
+    "ar": "كورينثيانز 🇧🇷"
+  },
+  "lyon": {
+    "en": "Olympique Lyonnais 🇫🇷",
+    "ar": "ليون 🇫🇷"
+  },
+  "alittihad": {
+    "en": "Al Ittihad 🇸🇦",
+    "ar": "الاتحاد السعودي 🇸🇦"
+  },
+  "groningen": {
+    "en": "FC Groningen 🇳🇱",
+    "ar": "جرونينجن 🇳🇱"
+  },
+  "celtic": {
+    "en": "Celtic 🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+    "ar": "سيلتيك 🏴󠁧󠁢󠁳󠁣󠁴󠁿"
+  },
+  "brescia": {
+    "en": "Brescia 🇮🇹",
+    "ar": "بريشيا 🇮🇹"
+  },
+  "nycfc": {
+    "en": "New York City FC 🇺🇸",
+    "ar": "نيويورك سيتي 🇺🇸"
+  },
+  "monterrey": {
+    "en": "Monterrey 🇲🇽",
+    "ar": "مونتيري 🇲🇽"
+  },
+  "schalke": {
+    "en": "Schalke 04 🇩🇪",
+    "ar": "شالكه 🇩🇪"
+  },
+  "wadidegla": {
+    "en": "Wadi Degla 🇪🇬",
+    "ar": "وادي دجلة 🇪🇬"
+  },
+  "frankfurt": {
+    "en": "Eintracht Frankfurt 🇩🇪",
+    "ar": "آينتراخت فرانكفورت 🇩🇪"
+  },
+  "birmingham": {
+    "en": "Birmingham City 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "برمنجهام سيتي 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "intermiami": {
+    "en": "Inter Miami 🇺🇸",
+    "ar": "إنتر ميامي 🇺🇸"
+  },
+  "tersana": {
+    "en": "Tersana 🇪🇬",
+    "ar": "الترسانة 🇪🇬"
+  },
+  "ahly": {
+    "en": "Al Ahly 🇪🇬",
+    "ar": "الأهلي 🇪🇬"
+  },
+  "zamalek": {
+    "en": "Zamalek 🇪🇬",
+    "ar": "الزمالك 🇪🇬"
+  },
+  "stuttgart": {
+    "en": "VfB Stuttgart 🇩🇪",
+    "ar": "شتوتجارت 🇩🇪"
+  },
+  "stpauli": {
+    "en": "FC St. Pauli 🇩🇪",
+    "ar": "سانت باولي 🇩🇪"
+  },
+  "atletico": {
+    "en": "Atlético Madrid 🇪🇸",
+    "ar": "أتلتيكو مدريد 🇪🇸"
+  },
+  "leverkusen": {
+    "en": "Bayer Leverkusen 🇩🇪",
+    "ar": "باير ليفركوزن 🇩🇪"
+  },
+  "westham": {
+    "en": "West Ham United 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "وست هام 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "river": {
+    "en": "River Plate 🇦🇷",
+    "ar": "ريفر بليت 🇦🇷"
+  },
+  "alarabi": {
+    "en": "Al Arabi 🇶🇦",
+    "ar": "العربي القطري 🇶🇦"
+  },
+  "vicenza": {
+    "en": "Vicenza 🇮🇹",
+    "ar": "فيتشنزا 🇮🇹"
+  },
+  "bologna": {
+    "en": "Bologna 🇮🇹",
+    "ar": "بولونيا 🇮🇹"
+  },
+  "saopaulo": {
+    "en": "São Paulo 🇧🇷",
+    "ar": "ساو باولو 🇧🇷"
+  },
+  "zaragoza": {
+    "en": "Real Zaragoza 🇪🇸",
+    "ar": "ريال سرقسطة 🇪🇸"
+  },
+  "palmeiras": {
+    "en": "Palmeiras 🇧🇷",
+    "ar": "بالميراس 🇧🇷"
+  },
+  "auxerre": {
+    "en": "Auxerre 🇫🇷",
+    "ar": "أوكسير 🇫🇷"
+  },
+  "nimes": {
+    "en": "Nîmes 🇫🇷",
+    "ar": "نيم 🇫🇷"
+  },
+  "leeds": {
+    "en": "Leeds United 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "ar": "ليدز يونايتد 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  "cskasofia": {
+    "en": "CSKA Sofia 🇧🇬",
+    "ar": "سسكا صوفيا 🇧🇬"
+  },
+  "chicagofire": {
+    "en": "Chicago Fire 🇺🇸",
+    "ar": "شيكاغو فاير 🇺🇸"
+  }
+}

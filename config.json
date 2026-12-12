@@ -1,0 +1,43 @@
+{
+  "port": 8095,
+  "maxPlayers": 30,
+  "stepSeconds": 12,
+  "choiceSeconds": 15,
+  "introSeconds": 4,
+  "revealSeconds": 7,
+  "wrongLockSeconds": 4,
+  "points": {
+    "guessMax": 100,
+    "guessMin": 20,
+    "speedBonusMax": 20,
+    "wrongPenalty": 10,
+    "choiceBase": 40,
+    "choiceSpeedMax": 40,
+    "fastestBonus": 20,
+    "streakStep": 0.1,
+    "streakMaxExtra": 0.5
+  },
+  "presets": {
+    "quick": {
+      "clues": 3,
+      "career": 2,
+      "quiz": 3,
+      "oddone": 2,
+      "final": 1
+    },
+    "standard": {
+      "clues": 4,
+      "career": 3,
+      "quiz": 5,
+      "oddone": 3,
+      "final": 1
+    },
+    "long": {
+      "clues": 6,
+      "career": 5,
+      "quiz": 8,
+      "oddone": 5,
+      "final": 2
+    }
+  }
+}
