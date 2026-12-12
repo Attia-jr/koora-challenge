@@ -324,6 +324,7 @@ const server = http.createServer(async (req, res) => {
       const { room, p } = auth({ room: u.searchParams.get('room'), pid: u.searchParams.get('pid'), token: u.searchParams.get('token') });
       if (!p) { res.writeHead(404); return res.end(); }
       res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache, no-transform', Connection: 'keep-alive', 'X-Accel-Buffering': 'no' });
+      if (res.socket) res.socket.setNoDelay(true);
       res.write(': hi\n\n');
       p.clients.add(res); p.lastSeen = now();
       broadcast(room);

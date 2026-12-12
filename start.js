@@ -61,7 +61,7 @@ async function checkLoop(url, tries = 20) {
 function tunnel(exe, attempt = 1) {
   console.log(`Starting public link (try ${attempt})...`);
   const log = fs.createWriteStream(LOG, { flags: 'a' });
-  const cf = spawn(exe, ['tunnel', '--no-autoupdate', '--url', LOCAL], { windowsHide: true });
+  const cf = spawn(exe, ['tunnel', '--no-autoupdate', '--protocol', 'http2', '--edge-ip-version', '4', '--url', LOCAL], { windowsHide: true });
   let found = false;
   const onData = d => {
     log.write(d);
